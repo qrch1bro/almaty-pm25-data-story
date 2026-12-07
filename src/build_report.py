@@ -127,7 +127,7 @@ r.bold = True
 r.font.size = Pt(16)
 r.font.color.rgb = INK
 para("CSS 330 Data Wrangling and Visualization · Final project report · December 2026", size=9, color=MUTED)
-para("Team: [Student 1 – data & wrangling] · [Student 2 – analysis & dashboard] · [Student 3 – model & story]", size=9, color=MUTED)
+para("Team: Arnur – data & wrangling · Arunay – analysis & dashboard · Nuray – model, app & story", size=9, color=MUTED)
 para("Audience: Almaty city Department of Ecology & Environment and a residents’ air-alert service. "
      "Code, data and dashboard: GitHub repository (README) — everything reruns with python run_all.py.",
      size=9, color=MUTED)

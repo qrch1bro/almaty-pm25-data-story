@@ -116,14 +116,14 @@ text(s, 0.9, 1.6, 11.5, 2.2, ["When is Almaty’s air dangerous —", "and can w
 text(s, 0.9, 3.9, 11, 1.2, ["From raw sensor files to a next-day PM2.5 alert · CSS 330 Final Project",
                             "Audience: Almaty Department of Ecology & Environment and a residents’ air-alert service"],
      size=18, bullet=False)
-text(s, 0.9, 5.6, 11, 0.8, ["Team: [Student 1] · [Student 2] · [Student 3]   |   December 2026"], size=14, color=MUTED, bullet=False)
-s.notes_slide.notes_text_frame.text = ("Speaker 1 (≈1 min). Hook: every winter Almaty disappears in smog, but residents "
+text(s, 0.9, 5.6, 11, 0.8, ["Team: Arnur · Arunay · Nuray   |   December 2026"], size=14, color=MUTED, bullet=False)
+s.notes_slide.notes_text_frame.text = ("Arnur (≈1 min). Hook: every winter Almaty disappears in smog, but residents "
     "find out only when it is already there. Our question for the Ecology Department: when is it dangerous, why, and can "
     "we warn people one day ahead?")
 
 # 2 ----------------------------------------------------------------- question
 s = new_slide("Four questions for the Department of Ecology", "The question",
-              "Speaker 1. Explain thresholds: WHO 24-h guideline 15; alert = US EPA 'unhealthy for sensitive groups' 35.5.")
+              "Arnur. Explain thresholds: WHO 24-h guideline 15; alert = US EPA 'unhealthy for sensitive groups' 35.5.")
 text(s, 0.6, 1.8, 6.3, 4.5, [("1  How bad? ", "Almaty vs. Bishkek, Tashkent, Dushanbe"),
                              ("2  When? ", "season, month, hour of day, weekday"),
                              ("3  Why? ", "temperature, wind, mixing height, precipitation"),
@@ -135,7 +135,7 @@ text(s, 7.6, 5.3, 4.9, 1.2, ["Why we chose it: a real, local, every-winter probl
 
 # 3 ----------------------------------------------------------------- data
 s = new_slide("Three open sources, joined on city + hour (UTC)", "Raw data",
-              "Speaker 1. OpenAQ API needs a key now, so we read the public S3 archive and found station ids by probing it. "
+              "Arnur. OpenAQ API needs a key now, so we read the public S3 archive and found station ids by probing it. "
               "Same reference instruments (U.S. Embassy BAM monitors) in all four capitals → fair comparison.")
 for i, (head, body) in enumerate([
         ("OpenAQ archive (AWS S3)", "Hourly PM2.5, U.S. Embassy reference monitors\n3,048 daily gzip CSV files · 84,746 rows\nAlmaty · Bishkek · Tashkent · Dushanbe"),
@@ -154,7 +154,7 @@ text(s, 0.6, 4.9, 12, 1.6, ["Period: 1 Sep 2023 – 14 Nov 2025 (two full heatin
 
 # 4 ----------------------------------------------------------------- wrangling
 s = new_slide("What was wrong in the raw data — and what we did", "Wrangling",
-              "Speaker 1. Walk through the table quickly; stress the two non-obvious problems on the next slide.")
+              "Arnur. Walk through the table quickly; stress the two non-obvious problems on the next slide.")
 rows = [("Ozone (ppm) mixed with PM2.5 in Tashkent files", "12,968 rows", "kept PM2.5 only"),
         ("−999 ‘no data’ code (means became negative)", "2,784", "→ missing"),
         ("Small negatives (instrument noise)", "1,045", "→ 0"),
@@ -177,7 +177,7 @@ footer(s, "Every step is logged in data/processed/wrangling_log.csv · Almaty 96
 
 # 5 ----------------------------------------------------------------- hidden problems
 s = new_slide("Two hidden problems we had to prove", "Wrangling",
-              "Speaker 1. (1) Bishkek decimals: impossible values interleaved with normal ones; no other monitor has decimals. "
+              "Arnur. (1) Bishkek decimals: impossible values interleaved with normal ones; no other monitor has decimals. "
               "(2) Time zone: New-Year fireworks at 00:00 local appear at midnight in our cleaned data → timestamps correct.")
 picture(s, "w01_bishkek_decimal_readings.png", 0.6, 1.8, w=6.2)
 text(s, 0.6, 4.6, 6.2, 2, ["Bishkek: 1/3 of readings are decimals with median 1.1 µg/m³ even in winter smog → flagged corrupt."], size=14)
@@ -187,7 +187,7 @@ text(s, 7.2, 1.9, 5.6, 4.5, [("Time-zone check: ", "Kazakhstan moved to UTC+5 on
 
 # 6 ----------------------------------------------------------------- how bad
 s = new_slide("Almaty: 1.9× the WHO guideline, 28 % alert days", "Q1 · How bad?",
-              "Speaker 2. Kruskal–Wallis + Holm-corrected Mann–Whitney: Almaty significantly cleaner than Tashkent and Dushanbe. "
+              "Arunay. Kruskal–Wallis + Holm-corrected Mann–Whitney: Almaty significantly cleaner than Tashkent and Dushanbe. "
               "Do not rank Bishkek (230 valid days). Limit: one monitor ≠ city average.")
 picture(s, "a01_aqi_share_by_city.png", 0.6, 1.75, w=7.6)
 stat(s, 8.7, 1.8, "29 µg/m³", "Almaty mean, Sep 2023 – Mar 2025")
@@ -196,7 +196,7 @@ stat(s, 8.7, 5.0, "p < 10⁻⁶⁰", "Kruskal–Wallis: cities differ")
 
 # 7 ----------------------------------------------------------------- when
 s = new_slide("Every alert day falls in the heating season", "Q2 · When?",
-              "Speaker 2. 157 of 157 alert days between 15 Oct and 15 Apr; 40 % of heating-season days are alert days. "
+              "Arunay. 157 of 157 alert days between 15 Oct and 15 Apr; 40 % of heating-season days are alert days. "
               "Weekend vs weekday p = 0.79 → heating, not commuter traffic.")
 picture(s, "a02_almaty_timeseries.png", 0.6, 1.7, w=7.9)
 picture(s, "a03_pivot_month_hour.png", 8.6, 1.7, w=4.4)
@@ -206,7 +206,7 @@ text(s, 0.6, 4.7, 12.2, 2, [("157 / 157 ", "alert days in the heating season · 
 
 # 8 ----------------------------------------------------------------- valley breeze
 s = new_slide("A surprise: the smog arrives at midday — carried uphill", "Q2 · When?",
-              "Speaker 2. Flat Tashkent peaks at night; Almaty's foothill monitor peaks 12–17 h. ERA5 wind turns northerly "
+              "Arunay. Flat Tashkent peaks at night; Almaty's foothill monitor peaks 12–17 h. ERA5 wind turns northerly "
               "(uphill) at midday; PM2.5 ≈ 50 with N/NW wind vs ≈ 29 with S/SE. Supported, not proven (coarse grid).")
 picture(s, "a10_valley_breeze.png", 0.6, 1.7, w=7.4)
 text(s, 8.3, 1.9, 4.6, 4.8, [("Monitor ", "sits in the southern foothills (~900 m)."),
@@ -216,7 +216,7 @@ text(s, 8.3, 1.9, 4.6, 4.8, [("Monitor ", "sits in the southern foothills (~900 
 
 # 9 ----------------------------------------------------------------- why
 s = new_slide("Cold, calm days with a shallow mixing layer", "Q3 · Why?",
-              "Speaker 2. Spearman: BLH −0.71, min temp −0.71, wind −0.30. Pivot shows interaction. Correlation ≠ causation; "
+              "Arunay. Spearman: BLH −0.71, min temp −0.71, wind −0.30. Pivot shows interaction. Correlation ≠ causation; "
               "temperature, BLH and heating move together → regression on next slide.")
 picture(s, "a07_pivot_temp_wind_alert.png", 0.6, 1.7, w=6.2)
 picture(s, "a06_weather_scatter.png", 7.0, 1.9, w=5.9)
@@ -225,7 +225,7 @@ text(s, 7.0, 4.3, 5.9, 2.4, [("Spearman ρ: ", "mixing height −0.71, temperatu
 
 # 10 ---------------------------------------------------------------- tests + regression
 s = new_slide("Statistics: the effects are real and sizeable", "Q4 · Tests & regression",
-              "Speaker 2. Welch on log PM, weekly-means check for autocorrelation; chi-square weak (V=0.10); OLS with "
+              "Arunay. Welch on log PM, weekly-means check for autocorrelation; chi-square weak (V=0.10); OLS with "
               "Newey–West errors, R²=0.61. Model B with BLH: cold and wind act through the mixing layer.")
 stat(s, 0.6, 1.8, "2.6×", "heating vs non-heating geometric mean (CI 2.4–2.8); weekly-means p ≈ 10⁻²²", w=3.9)
 stat(s, 4.7, 1.8, "1.4×", "calm days more often alert days (χ² p = 0.04, V = 0.10 — weak)", w=3.9)
@@ -245,7 +245,7 @@ text(s, 8.9, 3.6, 3.9, 3.2, ["Checks: residuals ≈ normal (log), VIF ≤ 5, Dur
 
 # 11 ---------------------------------------------------------------- model design
 s = new_slide("Advanced: a next-day alert model, validated like real life", "Q5 · Forecast",
-              "Speaker 3. Why boosting: non-linear interactions (cold AND calm), handles BLH gap natively. "
+              "Nuray. Why boosting: non-linear interactions (cold AND calm), handles BLH gap natively. "
               "Walk-forward: never trains on the future. Limitation: ERA5 = perfect weather forecast.")
 text(s, 0.6, 1.8, 6.2, 5, [("Target: ", "tomorrow’s daily mean PM2.5 in Almaty"),
                            ("Inputs: ", "today’s & recent PM2.5, tomorrow’s weather, calendar, CAMS value"),
@@ -257,7 +257,7 @@ footer(s, "Limitation: ERA5 reanalysis is used as a perfect weather forecast —
 
 # 12 ---------------------------------------------------------------- model results
 s = new_slide("85 % of dangerous days caught — CAMS catches 43 %", "Q5 · Results",
-              "Speaker 3. MAE 8.0 vs 9.8 persistence (−18 %); heating season 12.3 vs 15.2 vs 16.8. Without weather recall 64 %. "
+              "Nuray. MAE 8.0 vs 9.8 persistence (−18 %); heating season 12.3 vs 15.2 vs 16.8. Without weather recall 64 %. "
               "Threshold is a policy choice: 30 µg/m³ → 91 % recall, 68 % precision. Ridge close (F1 0.79).")
 picture(s, "m02_forecast_vs_observed.png", 0.6, 1.7, w=8.3)
 stat(s, 9.2, 1.75, "85 %", "alert days caught (74 / 87); 76 % of warnings right", ACCENT, w=3.6)
@@ -267,14 +267,14 @@ text(s, 0.6, 4.95, 8.3, 1.8, [("Anomaly detection: ", "6 days 2.3–3× dirtier 
 
 # 13 ---------------------------------------------------------------- dashboard
 s = new_slide("Power BI dashboard: three linked views", "Dashboard",
-              "Speaker 2. Live demo: change city/season slicers on page 1; hover the heat-map on page 2; show alert outcomes on page 3.")
+              "Arunay. Live demo: change city/season slicers on page 1; hover the heat-map on page 2; show alert outcomes on page 3.")
 picture(s, "dashboard_page1.png", 0.6, 1.7, w=6.1)
 picture(s, "dashboard_page3.png", 6.9, 1.7, w=6.1)
 text(s, 0.6, 5.3, 12.2, 1.5, ["1 Overview — slicers, KPI cards, trend, AQI share, monthly profile   ·   2 Almaty: when & why — heat-map, scatter, findings   ·   3 Forecast & alerts — model KPIs, forecast vs observed, outcomes, baselines"], size=14, bullet=False)
 
 # 13b --------------------------------------------------------------- small app
 s = new_slide("Small app: Almaty Air Alert — the model in residents’ hands", "Small app",
-              "Speaker 3. Live demo: python -m streamlit run app/app.py (open on a phone-width window). Tomorrow: live "
+              "Nuray. Live demo: python -m streamlit run app/app.py (open on a phone-width window). Tomorrow: live "
               "weather + CAMS from Open-Meteo, the cloud mascot changes mood and colour with the AQI category, 80 % range and "
               "chance of an alert day come from the real walk-forward errors, advice in Kazakh / Russian / English. "
               "3 days: recursive outlook, wider ranges. Map: the four capitals from our cleaned data. History: replay of "
@@ -290,7 +290,7 @@ footer(s, "Streamlit · live Open-Meteo weather + CAMS · same features as noteb
 
 # 14 ---------------------------------------------------------------- recommendations
 s = new_slide("Recommendations for the Department of Ecology", "Story",
-              "Speaker 3. End with action. Each recommendation maps to one finding.")
+              "Nuray. End with action. Each recommendation maps to one finding.")
 text(s, 0.6, 1.8, 12.2, 5, [("Launch a winter alert service (15 Oct – 15 Apr): ", "local model + official weather forecast; generic global-model apps miss 3 of 4 dangerous days."),
                             ("Set the threshold deliberately: ", "warn sensitive groups at a forecast ≈ 30 µg/m³ (91 % of alert days caught)."),
                             ("Target heating emissions: ", "cold, still, high-pressure days trigger smog; weekends are not cleaner — focus on stoves and coal."),
@@ -298,7 +298,7 @@ text(s, 0.6, 1.8, 12.2, 5, [("Launch a winter alert service (15 Oct – 15 Apr):
 
 # 15 ---------------------------------------------------------------- limits
 s = new_slide("Limits — and what we would do next", "Honesty",
-              "Speaker 3. Be ready for Q&A on each limit.")
+              "Nuray. Be ready for Q&A on each limit.")
 text(s, 0.6, 1.8, 6, 5, ["ERA5 used as a perfect weather forecast", "Only two winters; one monitor per city",
                          "U.S. Embassy feeds partly stopped in March 2025", "Bishkek data heavily corrupted",
                          "Coarse ERA5 grid in mountain terrain; BLH gap (H1 2024)", "Correlation / regression ≠ causation"], size=17)
@@ -308,7 +308,7 @@ text(s, 7.0, 1.8, 5.8, 5, [("Next: ", "use archived 1-day weather forecasts to t
 
 # 16 ---------------------------------------------------------------- thanks
 s = new_slide("Thank you — questions?", "Q&A",
-              "All: who explains what — Speaker 1 data & wrangling, Speaker 2 analysis & dashboard, Speaker 3 model & recommendations.")
+              "All: who explains what — Arnur data & wrangling, Arunay analysis & dashboard, Nuray model & recommendations.")
 text(s, 0.6, 2.0, 12, 3, ["Reproduce: python run_all.py --download  (≈ 6 min)",
                           "Repository: notebooks/, src/, app/, data/, dashboard/, report/, slides/",
                           "App: python -m streamlit run app/app.py",

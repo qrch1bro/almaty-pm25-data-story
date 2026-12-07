@@ -3,7 +3,7 @@
 CSS 330 Data Wrangling and Visualization · Final project "From Raw Data to Data Story"
 
 **Audience:** Almaty city Department of Ecology & Environment and a residents' air-alert service.
-**Team:** [Student 1 — data & wrangling] · [Student 2 — analysis & dashboard] · [Student 3 — model & story]
+**Team:** Arnur — data & wrangling · Arunay — analysis & dashboard · Nuray — model, app & story
 
 ## Key findings
 | | |
