@@ -1,0 +1,3 @@
+season,mean observed,mean CAMS,mean bias (CAMS − obs),MAE
+Heating (15 Oct–15 Apr),37.9,25.7,-12.2,16.9
+Non-heating,12.3,15.1,2.8,4.1

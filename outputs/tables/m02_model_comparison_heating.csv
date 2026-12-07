@@ -1,0 +1,7 @@
+,MAE,RMSE,R2,alert_precision,alert_recall,alert_F1
+① Persistence,15.228,21.399,0.395,0.69,0.69,0.69
+② Monthly climatology,16.769,22.925,0.306,0.7,0.724,0.712
+③ CAMS global model,16.813,25.712,0.127,0.804,0.425,0.556
+④ Ridge regression,12.806,18.464,0.55,0.758,0.828,0.791
+"⑤ Boosting, no weather",14.456,20.728,0.433,0.778,0.644,0.704
+⑥ Boosting + weather (final),12.331,17.001,0.618,0.755,0.851,0.8

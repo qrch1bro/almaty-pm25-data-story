@@ -1,0 +1,43 @@
+{
+  "start": "2023-09-01",
+  "end": "2025-11-14",
+  "stations": {
+    "Almaty": {
+      "openaq_ids": [
+        8876
+      ],
+      "lat": 43.252855,
+      "lon": 76.93118,
+      "country": "Kazakhstan",
+      "openaq_files": 790
+    },
+    "Bishkek": {
+      "openaq_ids": [
+        8827,
+        8225
+      ],
+      "lat": 42.827626,
+      "lon": 74.58384,
+      "country": "Kyrgyzstan",
+      "openaq_files": 937
+    },
+    "Tashkent": {
+      "openaq_ids": [
+        8881
+      ],
+      "lat": 41.3672,
+      "lon": 69.2725,
+      "country": "Uzbekistan",
+      "openaq_files": 549
+    },
+    "Dushanbe": {
+      "openaq_ids": [
+        8684
+      ],
+      "lat": 38.557671,
+      "lon": 68.775917,
+      "country": "Tajikistan",
+      "openaq_files": 772
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "PM25 data story",
+  "dataColors": ["#2a78d6", "#eb6834", "#eda100", "#1baf7a", "#6250d6", "#e87ba4", "#008300", "#e34948"],
+  "background": "#fcfcfb",
+  "foreground": "#0b0b0b",
+  "tableAccent": "#2a78d6",
+  "good": "#0ca30c",
+  "neutral": "#fab219",
+  "bad": "#d03b3b",
+  "maximum": "#0d366b",
+  "center": "#6da7ec",
+  "minimum": "#cde2fb",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#0b0b0b"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#52514e"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 24, "color": "#0b0b0b"}
+  },
+  "visualStyles": {
+    "*": {"*": {
+      "border": [{"show": true, "color": {"solid": {"color": "#e1e0d9"}}, "radius": 6}],
+      "background": [{"show": true, "color": {"solid": {"color": "#ffffff"}}}]
+    }},
+    "page": {"*": {"background": [{"color": {"solid": {"color": "#f9f9f7"}}, "transparency": 0}]}}
+  }
+}

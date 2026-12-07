@@ -1,0 +1,5 @@
+city,valid_days,mean,median,p90,max,pct_days_above_WHO,pct_alert_days,times_WHO_guideline_(mean)
+Almaty,524,29.2,17.5,71.5,144.6,56.9,27.9,1.9
+Bishkek,230,22.1,9.2,60.2,165.4,40.9,19.1,1.5
+Tashkent,491,40.4,27.8,94.1,219.2,76.0,40.5,2.7
+Dushanbe,509,55.0,41.2,116.9,355.4,92.1,57.8,3.7

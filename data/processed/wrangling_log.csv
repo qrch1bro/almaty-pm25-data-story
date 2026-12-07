@@ -1,0 +1,24 @@
+step,city,rows_affected,note
+1 keep PM2.5 only,Tashkent,12968,ozone rows (ppm) removed; mixed units in one column
+2 sentinel -999 -> NaN,Bishkek,1258,instrument 'no data' code
+2 sentinel -999 -> NaN,Tashkent,1526,instrument 'no data' code
+3 small negatives -> 0,Almaty,13,BAM noise around zero
+3 small negatives -> 0,Bishkek,935,BAM noise around zero
+3 small negatives -> 0,Dushanbe,12,BAM noise around zero
+3 small negatives -> 0,Tashkent,85,BAM noise around zero
+4 corrupted decimal readings -> NaN,Bishkek,6619,decimal values (median ~1 ug/m3) interleaved with normal ones; no other monitor reports decimals
+5 mixed UTC offsets -> UTC,Almaty,214,offset label still +06:00 for 8 days after the 1 Mar 2024 switch; timestamps unified in UTC
+6 merge duplicate feeds,Bishkek,376,8827 kept; gaps filled from duplicate feed 8225
+7 isolated spikes -> NaN,Bishkek,3,Hampel-type rule on hourly series
+7 isolated spikes -> NaN,Almaty,1,Hampel-type rule on hourly series
+7 isolated spikes -> NaN,Tashkent,1,Hampel-type rule on hourly series
+7 isolated spikes -> NaN,Dushanbe,8,Hampel-type rule on hourly series
+8 unit conversion,all,77376,wind speed km/h -> m/s
+9 BLH gap kept as NaN,Almaty,4368,source archive has no boundary-layer height for 2024-01-01..2024-06-30
+9 BLH gap kept as NaN,Bishkek,4368,source archive has no boundary-layer height for 2024-01-01..2024-06-30
+9 BLH gap kept as NaN,Dushanbe,4368,source archive has no boundary-layer height for 2024-01-01..2024-06-30
+9 BLH gap kept as NaN,Tashkent,4368,source archive has no boundary-layer height for 2024-01-01..2024-06-30
+10 daily mean needs >=18 valid hours,Almaty,29,days set to NaN (incomplete)
+10 daily mean needs >=18 valid hours,Bishkek,320,days set to NaN (incomplete)
+10 daily mean needs >=18 valid hours,Dushanbe,54,days set to NaN (incomplete)
+10 daily mean needs >=18 valid hours,Tashkent,60,days set to NaN (incomplete)

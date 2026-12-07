@@ -1,0 +1,1345 @@
+city,season,month,hour_local,pm25_mean,hours
+Almaty,Heating (15 Oct–15 Apr),1,0,43.89,57
+Almaty,Heating (15 Oct–15 Apr),1,1,36.39,56
+Almaty,Heating (15 Oct–15 Apr),1,2,38.61,57
+Almaty,Heating (15 Oct–15 Apr),1,3,31.65,57
+Almaty,Heating (15 Oct–15 Apr),1,4,27.86,57
+Almaty,Heating (15 Oct–15 Apr),1,5,25.8,56
+Almaty,Heating (15 Oct–15 Apr),1,6,28.77,57
+Almaty,Heating (15 Oct–15 Apr),1,7,26.51,57
+Almaty,Heating (15 Oct–15 Apr),1,8,27.67,57
+Almaty,Heating (15 Oct–15 Apr),1,9,31.02,57
+Almaty,Heating (15 Oct–15 Apr),1,10,36.04,57
+Almaty,Heating (15 Oct–15 Apr),1,11,54.98,55
+Almaty,Heating (15 Oct–15 Apr),1,12,74.02,57
+Almaty,Heating (15 Oct–15 Apr),1,13,81.6,57
+Almaty,Heating (15 Oct–15 Apr),1,14,84.67,57
+Almaty,Heating (15 Oct–15 Apr),1,15,86.39,57
+Almaty,Heating (15 Oct–15 Apr),1,16,84.16,57
+Almaty,Heating (15 Oct–15 Apr),1,17,81.53,57
+Almaty,Heating (15 Oct–15 Apr),1,18,77.27,56
+Almaty,Heating (15 Oct–15 Apr),1,19,72.34,56
+Almaty,Heating (15 Oct–15 Apr),1,20,63.29,56
+Almaty,Heating (15 Oct–15 Apr),1,21,54.16,56
+Almaty,Heating (15 Oct–15 Apr),1,22,47.34,56
+Almaty,Heating (15 Oct–15 Apr),1,23,47.59,56
+Almaty,Heating (15 Oct–15 Apr),2,0,55.86,57
+Almaty,Heating (15 Oct–15 Apr),2,1,50.26,57
+Almaty,Heating (15 Oct–15 Apr),2,2,43.77,57
+Almaty,Heating (15 Oct–15 Apr),2,3,40.33,57
+Almaty,Heating (15 Oct–15 Apr),2,4,36.26,57
+Almaty,Heating (15 Oct–15 Apr),2,5,36.02,57
+Almaty,Heating (15 Oct–15 Apr),2,6,35.36,56
+Almaty,Heating (15 Oct–15 Apr),2,7,33.86,56
+Almaty,Heating (15 Oct–15 Apr),2,8,43.36,56
+Almaty,Heating (15 Oct–15 Apr),2,9,51.55,56
+Almaty,Heating (15 Oct–15 Apr),2,10,65.63,54
+Almaty,Heating (15 Oct–15 Apr),2,11,81.98,51
+Almaty,Heating (15 Oct–15 Apr),2,12,82.07,56
+Almaty,Heating (15 Oct–15 Apr),2,13,87.33,55
+Almaty,Heating (15 Oct–15 Apr),2,14,83.35,55
+Almaty,Heating (15 Oct–15 Apr),2,15,82.39,56
+Almaty,Heating (15 Oct–15 Apr),2,16,82.54,56
+Almaty,Heating (15 Oct–15 Apr),2,17,80.53,55
+Almaty,Heating (15 Oct–15 Apr),2,18,80.25,55
+Almaty,Heating (15 Oct–15 Apr),2,19,75.11,55
+Almaty,Heating (15 Oct–15 Apr),2,20,73.46,56
+Almaty,Heating (15 Oct–15 Apr),2,21,73.75,56
+Almaty,Heating (15 Oct–15 Apr),2,22,66.66,56
+Almaty,Heating (15 Oct–15 Apr),2,23,62.61,56
+Almaty,Heating (15 Oct–15 Apr),3,0,21.46,61
+Almaty,Heating (15 Oct–15 Apr),3,1,19.7,61
+Almaty,Heating (15 Oct–15 Apr),3,2,19.74,62
+Almaty,Heating (15 Oct–15 Apr),3,3,15.97,61
+Almaty,Heating (15 Oct–15 Apr),3,4,16.7,61
+Almaty,Heating (15 Oct–15 Apr),3,5,15.74,61
+Almaty,Heating (15 Oct–15 Apr),3,6,17.87,61
+Almaty,Heating (15 Oct–15 Apr),3,7,20.2,61
+Almaty,Heating (15 Oct–15 Apr),3,8,22.71,62
+Almaty,Heating (15 Oct–15 Apr),3,9,30.9,61
+Almaty,Heating (15 Oct–15 Apr),3,10,37.05,57
+Almaty,Heating (15 Oct–15 Apr),3,11,38.76,62
+Almaty,Heating (15 Oct–15 Apr),3,12,34.74,62
+Almaty,Heating (15 Oct–15 Apr),3,13,33.44,62
+Almaty,Heating (15 Oct–15 Apr),3,14,33.53,62
+Almaty,Heating (15 Oct–15 Apr),3,15,31.44,62
+Almaty,Heating (15 Oct–15 Apr),3,16,29.95,62
+Almaty,Heating (15 Oct–15 Apr),3,17,32.44,62
+Almaty,Heating (15 Oct–15 Apr),3,18,34.74,62
+Almaty,Heating (15 Oct–15 Apr),3,19,34.16,62
+Almaty,Heating (15 Oct–15 Apr),3,20,28.64,61
+Almaty,Heating (15 Oct–15 Apr),3,21,27.58,62
+Almaty,Heating (15 Oct–15 Apr),3,22,23.85,62
+Almaty,Heating (15 Oct–15 Apr),3,23,20.8,61
+Almaty,Heating (15 Oct–15 Apr),4,0,13.0,30
+Almaty,Heating (15 Oct–15 Apr),4,1,12.0,30
+Almaty,Heating (15 Oct–15 Apr),4,2,12.1,30
+Almaty,Heating (15 Oct–15 Apr),4,3,12.87,30
+Almaty,Heating (15 Oct–15 Apr),4,4,13.0,30
+Almaty,Heating (15 Oct–15 Apr),4,5,12.0,30
+Almaty,Heating (15 Oct–15 Apr),4,6,12.6,30
+Almaty,Heating (15 Oct–15 Apr),4,7,14.23,30
+Almaty,Heating (15 Oct–15 Apr),4,8,16.53,30
+Almaty,Heating (15 Oct–15 Apr),4,9,21.43,30
+Almaty,Heating (15 Oct–15 Apr),4,10,21.37,30
+Almaty,Heating (15 Oct–15 Apr),4,11,18.63,30
+Almaty,Heating (15 Oct–15 Apr),4,12,18.8,30
+Almaty,Heating (15 Oct–15 Apr),4,13,17.07,30
+Almaty,Heating (15 Oct–15 Apr),4,14,15.87,30
+Almaty,Heating (15 Oct–15 Apr),4,15,15.73,30
+Almaty,Heating (15 Oct–15 Apr),4,16,15.53,30
+Almaty,Heating (15 Oct–15 Apr),4,17,16.83,30
+Almaty,Heating (15 Oct–15 Apr),4,18,21.23,30
+Almaty,Heating (15 Oct–15 Apr),4,19,22.23,30
+Almaty,Heating (15 Oct–15 Apr),4,20,19.97,30
+Almaty,Heating (15 Oct–15 Apr),4,21,16.8,30
+Almaty,Heating (15 Oct–15 Apr),4,22,15.1,30
+Almaty,Heating (15 Oct–15 Apr),4,23,14.27,30
+Almaty,Heating (15 Oct–15 Apr),10,0,18.14,50
+Almaty,Heating (15 Oct–15 Apr),10,1,17.02,51
+Almaty,Heating (15 Oct–15 Apr),10,2,16.94,51
+Almaty,Heating (15 Oct–15 Apr),10,3,15.82,51
+Almaty,Heating (15 Oct–15 Apr),10,4,13.73,51
+Almaty,Heating (15 Oct–15 Apr),10,5,12.57,51
+Almaty,Heating (15 Oct–15 Apr),10,6,13.67,51
+Almaty,Heating (15 Oct–15 Apr),10,7,16.27,51
+Almaty,Heating (15 Oct–15 Apr),10,8,20.24,51
+Almaty,Heating (15 Oct–15 Apr),10,9,23.94,51
+Almaty,Heating (15 Oct–15 Apr),10,10,26.75,51
+Almaty,Heating (15 Oct–15 Apr),10,11,28.33,49
+Almaty,Heating (15 Oct–15 Apr),10,12,29.02,51
+Almaty,Heating (15 Oct–15 Apr),10,13,29.84,50
+Almaty,Heating (15 Oct–15 Apr),10,14,31.48,50
+Almaty,Heating (15 Oct–15 Apr),10,15,32.04,50
+Almaty,Heating (15 Oct–15 Apr),10,16,31.24,50
+Almaty,Heating (15 Oct–15 Apr),10,17,32.92,51
+Almaty,Heating (15 Oct–15 Apr),10,18,32.49,51
+Almaty,Heating (15 Oct–15 Apr),10,19,26.88,51
+Almaty,Heating (15 Oct–15 Apr),10,20,24.61,51
+Almaty,Heating (15 Oct–15 Apr),10,21,21.37,51
+Almaty,Heating (15 Oct–15 Apr),10,22,20.56,50
+Almaty,Heating (15 Oct–15 Apr),10,23,18.74,50
+Almaty,Heating (15 Oct–15 Apr),11,0,18.12,74
+Almaty,Heating (15 Oct–15 Apr),11,1,15.27,74
+Almaty,Heating (15 Oct–15 Apr),11,2,14.22,72
+Almaty,Heating (15 Oct–15 Apr),11,3,13.47,73
+Almaty,Heating (15 Oct–15 Apr),11,4,13.3,74
+Almaty,Heating (15 Oct–15 Apr),11,5,13.0,74
+Almaty,Heating (15 Oct–15 Apr),11,6,14.16,73
+Almaty,Heating (15 Oct–15 Apr),11,7,16.35,72
+Almaty,Heating (15 Oct–15 Apr),11,8,18.6,72
+Almaty,Heating (15 Oct–15 Apr),11,9,25.74,73
+Almaty,Heating (15 Oct–15 Apr),11,10,31.71,72
+Almaty,Heating (15 Oct–15 Apr),11,11,39.34,70
+Almaty,Heating (15 Oct–15 Apr),11,12,41.01,74
+Almaty,Heating (15 Oct–15 Apr),11,13,44.84,74
+Almaty,Heating (15 Oct–15 Apr),11,14,45.16,74
+Almaty,Heating (15 Oct–15 Apr),11,15,46.18,73
+Almaty,Heating (15 Oct–15 Apr),11,16,43.32,74
+Almaty,Heating (15 Oct–15 Apr),11,17,40.95,73
+Almaty,Heating (15 Oct–15 Apr),11,18,36.81,73
+Almaty,Heating (15 Oct–15 Apr),11,19,36.1,72
+Almaty,Heating (15 Oct–15 Apr),11,20,32.14,71
+Almaty,Heating (15 Oct–15 Apr),11,21,26.45,73
+Almaty,Heating (15 Oct–15 Apr),11,22,23.22,72
+Almaty,Heating (15 Oct–15 Apr),11,23,21.89,73
+Almaty,Heating (15 Oct–15 Apr),12,0,40.03,62
+Almaty,Heating (15 Oct–15 Apr),12,1,34.76,62
+Almaty,Heating (15 Oct–15 Apr),12,2,30.69,62
+Almaty,Heating (15 Oct–15 Apr),12,3,27.52,62
+Almaty,Heating (15 Oct–15 Apr),12,4,25.94,62
+Almaty,Heating (15 Oct–15 Apr),12,5,25.08,62
+Almaty,Heating (15 Oct–15 Apr),12,6,22.98,62
+Almaty,Heating (15 Oct–15 Apr),12,7,27.08,62
+Almaty,Heating (15 Oct–15 Apr),12,8,29.48,61
+Almaty,Heating (15 Oct–15 Apr),12,9,38.05,61
+Almaty,Heating (15 Oct–15 Apr),12,10,48.55,62
+Almaty,Heating (15 Oct–15 Apr),12,11,56.76,55
+Almaty,Heating (15 Oct–15 Apr),12,12,66.65,62
+Almaty,Heating (15 Oct–15 Apr),12,13,71.94,62
+Almaty,Heating (15 Oct–15 Apr),12,14,73.63,62
+Almaty,Heating (15 Oct–15 Apr),12,15,71.47,62
+Almaty,Heating (15 Oct–15 Apr),12,16,71.29,62
+Almaty,Heating (15 Oct–15 Apr),12,17,70.37,62
+Almaty,Heating (15 Oct–15 Apr),12,18,64.68,62
+Almaty,Heating (15 Oct–15 Apr),12,19,57.61,62
+Almaty,Heating (15 Oct–15 Apr),12,20,56.34,62
+Almaty,Heating (15 Oct–15 Apr),12,21,50.35,62
+Almaty,Heating (15 Oct–15 Apr),12,22,46.9,62
+Almaty,Heating (15 Oct–15 Apr),12,23,44.85,61
+Almaty,Non-heating,4,0,12.77,30
+Almaty,Non-heating,4,1,12.5,30
+Almaty,Non-heating,4,2,11.27,30
+Almaty,Non-heating,4,3,10.27,30
+Almaty,Non-heating,4,4,9.47,30
+Almaty,Non-heating,4,5,9.3,30
+Almaty,Non-heating,4,6,8.93,30
+Almaty,Non-heating,4,7,9.93,30
+Almaty,Non-heating,4,8,10.77,30
+Almaty,Non-heating,4,9,15.3,30
+Almaty,Non-heating,4,10,14.27,30
+Almaty,Non-heating,4,11,14.17,30
+Almaty,Non-heating,4,12,14.8,30
+Almaty,Non-heating,4,13,14.97,30
+Almaty,Non-heating,4,14,14.38,29
+Almaty,Non-heating,4,15,13.27,30
+Almaty,Non-heating,4,16,13.87,30
+Almaty,Non-heating,4,17,15.07,30
+Almaty,Non-heating,4,18,16.07,30
+Almaty,Non-heating,4,19,17.43,30
+Almaty,Non-heating,4,20,15.8,30
+Almaty,Non-heating,4,21,15.6,30
+Almaty,Non-heating,4,22,13.73,30
+Almaty,Non-heating,4,23,13.03,30
+Almaty,Non-heating,5,0,9.69,62
+Almaty,Non-heating,5,1,9.32,62
+Almaty,Non-heating,5,2,8.4,62
+Almaty,Non-heating,5,3,6.93,60
+Almaty,Non-heating,5,4,7.07,60
+Almaty,Non-heating,5,5,7.51,61
+Almaty,Non-heating,5,6,8.66,62
+Almaty,Non-heating,5,7,9.52,62
+Almaty,Non-heating,5,8,10.35,62
+Almaty,Non-heating,5,9,11.97,61
+Almaty,Non-heating,5,10,12.98,61
+Almaty,Non-heating,5,11,13.68,62
+Almaty,Non-heating,5,12,13.9,62
+Almaty,Non-heating,5,13,13.77,62
+Almaty,Non-heating,5,14,12.55,62
+Almaty,Non-heating,5,15,12.87,62
+Almaty,Non-heating,5,16,12.61,62
+Almaty,Non-heating,5,17,13.16,62
+Almaty,Non-heating,5,18,14.39,62
+Almaty,Non-heating,5,19,15.9,62
+Almaty,Non-heating,5,20,14.47,62
+Almaty,Non-heating,5,21,13.21,62
+Almaty,Non-heating,5,22,11.81,62
+Almaty,Non-heating,5,23,10.55,62
+Almaty,Non-heating,6,0,10.68,60
+Almaty,Non-heating,6,1,10.3,60
+Almaty,Non-heating,6,2,10.07,60
+Almaty,Non-heating,6,3,9.77,60
+Almaty,Non-heating,6,4,9.5,60
+Almaty,Non-heating,6,5,9.62,60
+Almaty,Non-heating,6,6,10.03,60
+Almaty,Non-heating,6,7,12.03,60
+Almaty,Non-heating,6,8,13.87,60
+Almaty,Non-heating,6,9,14.08,60
+Almaty,Non-heating,6,10,14.05,60
+Almaty,Non-heating,6,11,13.23,60
+Almaty,Non-heating,6,12,12.5,60
+Almaty,Non-heating,6,13,12.65,60
+Almaty,Non-heating,6,14,12.05,60
+Almaty,Non-heating,6,15,12.3,60
+Almaty,Non-heating,6,16,13.42,60
+Almaty,Non-heating,6,17,13.62,60
+Almaty,Non-heating,6,18,14.27,60
+Almaty,Non-heating,6,19,15.63,60
+Almaty,Non-heating,6,20,14.02,60
+Almaty,Non-heating,6,21,13.73,60
+Almaty,Non-heating,6,22,13.37,60
+Almaty,Non-heating,6,23,12.95,60
+Almaty,Non-heating,7,0,9.87,62
+Almaty,Non-heating,7,1,9.1,62
+Almaty,Non-heating,7,2,8.56,62
+Almaty,Non-heating,7,3,8.38,61
+Almaty,Non-heating,7,4,8.44,62
+Almaty,Non-heating,7,5,9.26,62
+Almaty,Non-heating,7,6,8.39,62
+Almaty,Non-heating,7,7,8.6,62
+Almaty,Non-heating,7,8,9.53,62
+Almaty,Non-heating,7,9,10.46,61
+Almaty,Non-heating,7,10,10.92,62
+Almaty,Non-heating,7,11,11.94,62
+Almaty,Non-heating,7,12,11.43,61
+Almaty,Non-heating,7,13,11.15,62
+Almaty,Non-heating,7,14,11.06,62
+Almaty,Non-heating,7,15,10.95,62
+Almaty,Non-heating,7,16,11.03,62
+Almaty,Non-heating,7,17,12.5,62
+Almaty,Non-heating,7,18,12.74,62
+Almaty,Non-heating,7,19,14.18,62
+Almaty,Non-heating,7,20,13.24,62
+Almaty,Non-heating,7,21,11.98,62
+Almaty,Non-heating,7,22,11.5,62
+Almaty,Non-heating,7,23,11.15,62
+Almaty,Non-heating,8,0,10.21,62
+Almaty,Non-heating,8,1,9.77,62
+Almaty,Non-heating,8,2,8.89,62
+Almaty,Non-heating,8,3,8.89,61
+Almaty,Non-heating,8,4,8.97,62
+Almaty,Non-heating,8,5,8.97,62
+Almaty,Non-heating,8,6,8.98,62
+Almaty,Non-heating,8,7,8.9,62
+Almaty,Non-heating,8,8,10.5,62
+Almaty,Non-heating,8,9,10.87,62
+Almaty,Non-heating,8,10,10.45,62
+Almaty,Non-heating,8,11,10.21,62
+Almaty,Non-heating,8,12,9.9,62
+Almaty,Non-heating,8,13,10.06,62
+Almaty,Non-heating,8,14,10.92,62
+Almaty,Non-heating,8,15,11.03,62
+Almaty,Non-heating,8,16,11.19,62
+Almaty,Non-heating,8,17,12.08,62
+Almaty,Non-heating,8,18,14.55,62
+Almaty,Non-heating,8,19,14.4,62
+Almaty,Non-heating,8,20,13.66,62
+Almaty,Non-heating,8,21,12.95,62
+Almaty,Non-heating,8,22,11.89,62
+Almaty,Non-heating,8,23,11.52,62
+Almaty,Non-heating,9,0,11.78,81
+Almaty,Non-heating,9,1,10.78,82
+Almaty,Non-heating,9,2,10.52,82
+Almaty,Non-heating,9,3,9.96,81
+Almaty,Non-heating,9,4,8.59,83
+Almaty,Non-heating,9,5,9.16,83
+Almaty,Non-heating,9,6,10.04,83
+Almaty,Non-heating,9,7,10.61,83
+Almaty,Non-heating,9,8,11.72,83
+Almaty,Non-heating,9,9,13.1,82
+Almaty,Non-heating,9,10,14.04,81
+Almaty,Non-heating,9,11,14.72,80
+Almaty,Non-heating,9,12,14.74,80
+Almaty,Non-heating,9,13,15.37,81
+Almaty,Non-heating,9,14,15.47,81
+Almaty,Non-heating,9,15,14.4,81
+Almaty,Non-heating,9,16,15.24,82
+Almaty,Non-heating,9,17,16.48,82
+Almaty,Non-heating,9,18,17.07,82
+Almaty,Non-heating,9,19,17.15,81
+Almaty,Non-heating,9,20,16.51,81
+Almaty,Non-heating,9,21,15.25,81
+Almaty,Non-heating,9,22,13.85,81
+Almaty,Non-heating,9,23,12.57,81
+Almaty,Non-heating,10,0,13.15,33
+Almaty,Non-heating,10,1,10.56,32
+Almaty,Non-heating,10,2,9.79,33
+Almaty,Non-heating,10,3,9.24,33
+Almaty,Non-heating,10,4,9.79,33
+Almaty,Non-heating,10,5,9.88,33
+Almaty,Non-heating,10,6,11.42,33
+Almaty,Non-heating,10,7,12.09,33
+Almaty,Non-heating,10,8,14.09,33
+Almaty,Non-heating,10,9,15.7,33
+Almaty,Non-heating,10,10,17.15,33
+Almaty,Non-heating,10,11,19.24,33
+Almaty,Non-heating,10,12,20.18,33
+Almaty,Non-heating,10,13,21.55,33
+Almaty,Non-heating,10,14,20.36,33
+Almaty,Non-heating,10,15,20.18,33
+Almaty,Non-heating,10,16,18.91,33
+Almaty,Non-heating,10,17,19.94,33
+Almaty,Non-heating,10,18,22.03,33
+Almaty,Non-heating,10,19,21.61,33
+Almaty,Non-heating,10,20,19.82,33
+Almaty,Non-heating,10,21,17.91,33
+Almaty,Non-heating,10,22,15.52,33
+Almaty,Non-heating,10,23,13.71,34
+Bishkek,Heating (15 Oct–15 Apr),1,0,44.13,38
+Bishkek,Heating (15 Oct–15 Apr),1,1,40.78,45
+Bishkek,Heating (15 Oct–15 Apr),1,2,34.66,41
+Bishkek,Heating (15 Oct–15 Apr),1,3,36.25,40
+Bishkek,Heating (15 Oct–15 Apr),1,4,28.85,39
+Bishkek,Heating (15 Oct–15 Apr),1,5,25.27,44
+Bishkek,Heating (15 Oct–15 Apr),1,6,25.25,40
+Bishkek,Heating (15 Oct–15 Apr),1,7,24.16,38
+Bishkek,Heating (15 Oct–15 Apr),1,8,21.29,41
+Bishkek,Heating (15 Oct–15 Apr),1,9,26.68,38
+Bishkek,Heating (15 Oct–15 Apr),1,10,33.08,40
+Bishkek,Heating (15 Oct–15 Apr),1,11,36.37,41
+Bishkek,Heating (15 Oct–15 Apr),1,12,36.48,44
+Bishkek,Heating (15 Oct–15 Apr),1,13,47.56,41
+Bishkek,Heating (15 Oct–15 Apr),1,14,63.07,43
+Bishkek,Heating (15 Oct–15 Apr),1,15,62.39,44
+Bishkek,Heating (15 Oct–15 Apr),1,16,62.36,39
+Bishkek,Heating (15 Oct–15 Apr),1,17,63.57,42
+Bishkek,Heating (15 Oct–15 Apr),1,18,72.5,42
+Bishkek,Heating (15 Oct–15 Apr),1,19,75.0,39
+Bishkek,Heating (15 Oct–15 Apr),1,20,68.54,46
+Bishkek,Heating (15 Oct–15 Apr),1,21,67.48,44
+Bishkek,Heating (15 Oct–15 Apr),1,22,63.09,45
+Bishkek,Heating (15 Oct–15 Apr),1,23,54.88,40
+Bishkek,Heating (15 Oct–15 Apr),2,0,55.2,41
+Bishkek,Heating (15 Oct–15 Apr),2,1,48.93,45
+Bishkek,Heating (15 Oct–15 Apr),2,2,43.93,44
+Bishkek,Heating (15 Oct–15 Apr),2,3,43.27,44
+Bishkek,Heating (15 Oct–15 Apr),2,4,44.76,45
+Bishkek,Heating (15 Oct–15 Apr),2,5,45.36,45
+Bishkek,Heating (15 Oct–15 Apr),2,6,32.72,40
+Bishkek,Heating (15 Oct–15 Apr),2,7,26.12,42
+Bishkek,Heating (15 Oct–15 Apr),2,8,30.83,41
+Bishkek,Heating (15 Oct–15 Apr),2,9,34.44,41
+Bishkek,Heating (15 Oct–15 Apr),2,10,39.26,43
+Bishkek,Heating (15 Oct–15 Apr),2,11,42.34,41
+Bishkek,Heating (15 Oct–15 Apr),2,12,49.02,45
+Bishkek,Heating (15 Oct–15 Apr),2,13,58.93,41
+Bishkek,Heating (15 Oct–15 Apr),2,14,60.05,39
+Bishkek,Heating (15 Oct–15 Apr),2,15,55.67,42
+Bishkek,Heating (15 Oct–15 Apr),2,16,49.93,44
+Bishkek,Heating (15 Oct–15 Apr),2,17,58.84,45
+Bishkek,Heating (15 Oct–15 Apr),2,18,63.44,39
+Bishkek,Heating (15 Oct–15 Apr),2,19,71.34,38
+Bishkek,Heating (15 Oct–15 Apr),2,20,73.13,45
+Bishkek,Heating (15 Oct–15 Apr),2,21,71.0,44
+Bishkek,Heating (15 Oct–15 Apr),2,22,68.19,42
+Bishkek,Heating (15 Oct–15 Apr),2,23,56.3,40
+Bishkek,Heating (15 Oct–15 Apr),3,0,33.55,20
+Bishkek,Heating (15 Oct–15 Apr),3,1,29.71,24
+Bishkek,Heating (15 Oct–15 Apr),3,2,24.42,19
+Bishkek,Heating (15 Oct–15 Apr),3,3,22.5,20
+Bishkek,Heating (15 Oct–15 Apr),3,4,25.05,20
+Bishkek,Heating (15 Oct–15 Apr),3,5,23.28,18
+Bishkek,Heating (15 Oct–15 Apr),3,6,15.47,19
+Bishkek,Heating (15 Oct–15 Apr),3,7,12.21,14
+Bishkek,Heating (15 Oct–15 Apr),3,8,26.7,20
+Bishkek,Heating (15 Oct–15 Apr),3,9,24.41,17
+Bishkek,Heating (15 Oct–15 Apr),3,10,31.21,14
+Bishkek,Heating (15 Oct–15 Apr),3,11,27.0,16
+Bishkek,Heating (15 Oct–15 Apr),3,12,29.73,22
+Bishkek,Heating (15 Oct–15 Apr),3,13,23.75,20
+Bishkek,Heating (15 Oct–15 Apr),3,14,21.38,21
+Bishkek,Heating (15 Oct–15 Apr),3,15,19.56,18
+Bishkek,Heating (15 Oct–15 Apr),3,16,22.77,22
+Bishkek,Heating (15 Oct–15 Apr),3,17,18.95,20
+Bishkek,Heating (15 Oct–15 Apr),3,18,21.24,21
+Bishkek,Heating (15 Oct–15 Apr),3,19,27.29,17
+Bishkek,Heating (15 Oct–15 Apr),3,20,31.21,19
+Bishkek,Heating (15 Oct–15 Apr),3,21,35.13,15
+Bishkek,Heating (15 Oct–15 Apr),3,22,43.5,16
+Bishkek,Heating (15 Oct–15 Apr),3,23,35.05,19
+Bishkek,Heating (15 Oct–15 Apr),4,0,15.27,11
+Bishkek,Heating (15 Oct–15 Apr),4,1,12.73,11
+Bishkek,Heating (15 Oct–15 Apr),4,2,9.0,10
+Bishkek,Heating (15 Oct–15 Apr),4,3,8.67,9
+Bishkek,Heating (15 Oct–15 Apr),4,4,6.0,9
+Bishkek,Heating (15 Oct–15 Apr),4,5,7.0,8
+Bishkek,Heating (15 Oct–15 Apr),4,6,7.38,8
+Bishkek,Heating (15 Oct–15 Apr),4,7,5.71,7
+Bishkek,Heating (15 Oct–15 Apr),4,8,8.7,10
+Bishkek,Heating (15 Oct–15 Apr),4,9,8.55,11
+Bishkek,Heating (15 Oct–15 Apr),4,10,9.45,11
+Bishkek,Heating (15 Oct–15 Apr),4,11,10.56,9
+Bishkek,Heating (15 Oct–15 Apr),4,12,7.17,6
+Bishkek,Heating (15 Oct–15 Apr),4,13,11.33,12
+Bishkek,Heating (15 Oct–15 Apr),4,14,9.82,11
+Bishkek,Heating (15 Oct–15 Apr),4,15,7.1,10
+Bishkek,Heating (15 Oct–15 Apr),4,16,9.11,9
+Bishkek,Heating (15 Oct–15 Apr),4,17,8.62,13
+Bishkek,Heating (15 Oct–15 Apr),4,18,6.56,9
+Bishkek,Heating (15 Oct–15 Apr),4,19,8.43,7
+Bishkek,Heating (15 Oct–15 Apr),4,20,14.56,9
+Bishkek,Heating (15 Oct–15 Apr),4,21,15.38,8
+Bishkek,Heating (15 Oct–15 Apr),4,22,11.78,9
+Bishkek,Heating (15 Oct–15 Apr),4,23,15.62,8
+Bishkek,Heating (15 Oct–15 Apr),10,0,14.62,21
+Bishkek,Heating (15 Oct–15 Apr),10,1,19.13,15
+Bishkek,Heating (15 Oct–15 Apr),10,2,13.38,21
+Bishkek,Heating (15 Oct–15 Apr),10,3,9.78,23
+Bishkek,Heating (15 Oct–15 Apr),10,4,8.13,23
+Bishkek,Heating (15 Oct–15 Apr),10,5,8.05,22
+Bishkek,Heating (15 Oct–15 Apr),10,6,5.36,22
+Bishkek,Heating (15 Oct–15 Apr),10,7,7.62,21
+Bishkek,Heating (15 Oct–15 Apr),10,8,9.22,18
+Bishkek,Heating (15 Oct–15 Apr),10,9,11.84,19
+Bishkek,Heating (15 Oct–15 Apr),10,10,9.85,26
+Bishkek,Heating (15 Oct–15 Apr),10,11,11.19,21
+Bishkek,Heating (15 Oct–15 Apr),10,12,9.94,18
+Bishkek,Heating (15 Oct–15 Apr),10,13,12.0,22
+Bishkek,Heating (15 Oct–15 Apr),10,14,13.92,25
+Bishkek,Heating (15 Oct–15 Apr),10,15,11.35,20
+Bishkek,Heating (15 Oct–15 Apr),10,16,14.37,19
+Bishkek,Heating (15 Oct–15 Apr),10,17,14.22,18
+Bishkek,Heating (15 Oct–15 Apr),10,18,23.35,20
+Bishkek,Heating (15 Oct–15 Apr),10,19,26.85,20
+Bishkek,Heating (15 Oct–15 Apr),10,20,23.25,20
+Bishkek,Heating (15 Oct–15 Apr),10,21,21.65,23
+Bishkek,Heating (15 Oct–15 Apr),10,22,14.45,22
+Bishkek,Heating (15 Oct–15 Apr),10,23,17.82,22
+Bishkek,Heating (15 Oct–15 Apr),11,0,21.23,35
+Bishkek,Heating (15 Oct–15 Apr),11,1,16.19,32
+Bishkek,Heating (15 Oct–15 Apr),11,2,10.76,29
+Bishkek,Heating (15 Oct–15 Apr),11,3,10.54,26
+Bishkek,Heating (15 Oct–15 Apr),11,4,9.71,31
+Bishkek,Heating (15 Oct–15 Apr),11,5,11.58,36
+Bishkek,Heating (15 Oct–15 Apr),11,6,9.7,30
+Bishkek,Heating (15 Oct–15 Apr),11,7,9.23,35
+Bishkek,Heating (15 Oct–15 Apr),11,8,11.76,34
+Bishkek,Heating (15 Oct–15 Apr),11,9,14.37,35
+Bishkek,Heating (15 Oct–15 Apr),11,10,18.43,37
+Bishkek,Heating (15 Oct–15 Apr),11,11,17.96,27
+Bishkek,Heating (15 Oct–15 Apr),11,12,23.07,30
+Bishkek,Heating (15 Oct–15 Apr),11,13,25.86,29
+Bishkek,Heating (15 Oct–15 Apr),11,14,24.71,38
+Bishkek,Heating (15 Oct–15 Apr),11,15,18.23,26
+Bishkek,Heating (15 Oct–15 Apr),11,16,26.03,33
+Bishkek,Heating (15 Oct–15 Apr),11,17,32.06,36
+Bishkek,Heating (15 Oct–15 Apr),11,18,43.38,29
+Bishkek,Heating (15 Oct–15 Apr),11,19,40.62,29
+Bishkek,Heating (15 Oct–15 Apr),11,20,40.64,36
+Bishkek,Heating (15 Oct–15 Apr),11,21,32.9,41
+Bishkek,Heating (15 Oct–15 Apr),11,22,30.33,30
+Bishkek,Heating (15 Oct–15 Apr),11,23,21.96,26
+Bishkek,Heating (15 Oct–15 Apr),12,0,47.59,32
+Bishkek,Heating (15 Oct–15 Apr),12,1,31.35,31
+Bishkek,Heating (15 Oct–15 Apr),12,2,26.33,33
+Bishkek,Heating (15 Oct–15 Apr),12,3,30.97,36
+Bishkek,Heating (15 Oct–15 Apr),12,4,22.94,31
+Bishkek,Heating (15 Oct–15 Apr),12,5,25.16,25
+Bishkek,Heating (15 Oct–15 Apr),12,6,19.62,29
+Bishkek,Heating (15 Oct–15 Apr),12,7,15.19,27
+Bishkek,Heating (15 Oct–15 Apr),12,8,19.05,21
+Bishkek,Heating (15 Oct–15 Apr),12,9,29.25,28
+Bishkek,Heating (15 Oct–15 Apr),12,10,23.2,30
+Bishkek,Heating (15 Oct–15 Apr),12,11,32.22,27
+Bishkek,Heating (15 Oct–15 Apr),12,12,37.58,31
+Bishkek,Heating (15 Oct–15 Apr),12,13,59.64,25
+Bishkek,Heating (15 Oct–15 Apr),12,14,55.74,27
+Bishkek,Heating (15 Oct–15 Apr),12,15,59.82,34
+Bishkek,Heating (15 Oct–15 Apr),12,16,66.85,34
+Bishkek,Heating (15 Oct–15 Apr),12,17,64.03,29
+Bishkek,Heating (15 Oct–15 Apr),12,18,80.15,33
+Bishkek,Heating (15 Oct–15 Apr),12,19,79.06,36
+Bishkek,Heating (15 Oct–15 Apr),12,20,70.97,38
+Bishkek,Heating (15 Oct–15 Apr),12,21,61.3,27
+Bishkek,Heating (15 Oct–15 Apr),12,22,67.37,30
+Bishkek,Heating (15 Oct–15 Apr),12,23,63.17,24
+Bishkek,Non-heating,4,0,8.83,6
+Bishkek,Non-heating,4,1,5.7,10
+Bishkek,Non-heating,4,2,5.38,8
+Bishkek,Non-heating,4,3,7.71,7
+Bishkek,Non-heating,4,4,3.86,7
+Bishkek,Non-heating,4,5,2.8,5
+Bishkek,Non-heating,4,6,6.17,6
+Bishkek,Non-heating,4,7,3.75,8
+Bishkek,Non-heating,4,8,7.75,8
+Bishkek,Non-heating,4,9,8.7,10
+Bishkek,Non-heating,4,10,8.25,12
+Bishkek,Non-heating,4,11,10.11,9
+Bishkek,Non-heating,4,12,6.14,7
+Bishkek,Non-heating,4,13,6.3,10
+Bishkek,Non-heating,4,14,5.0,9
+Bishkek,Non-heating,4,15,4.44,9
+Bishkek,Non-heating,4,16,5.14,7
+Bishkek,Non-heating,4,17,5.58,12
+Bishkek,Non-heating,4,18,4.6,5
+Bishkek,Non-heating,4,19,6.0,10
+Bishkek,Non-heating,4,20,6.4,5
+Bishkek,Non-heating,4,21,7.67,9
+Bishkek,Non-heating,4,22,8.6,10
+Bishkek,Non-heating,4,23,7.0,7
+Bishkek,Non-heating,5,0,5.62,26
+Bishkek,Non-heating,5,1,4.65,26
+Bishkek,Non-heating,5,2,4.23,26
+Bishkek,Non-heating,5,3,6.23,26
+Bishkek,Non-heating,5,4,4.0,25
+Bishkek,Non-heating,5,5,2.96,26
+Bishkek,Non-heating,5,6,2.08,24
+Bishkek,Non-heating,5,7,1.83,29
+Bishkek,Non-heating,5,8,3.74,27
+Bishkek,Non-heating,5,9,6.57,28
+Bishkek,Non-heating,5,10,3.57,28
+Bishkek,Non-heating,5,11,4.38,26
+Bishkek,Non-heating,5,12,4.43,28
+Bishkek,Non-heating,5,13,3.38,26
+Bishkek,Non-heating,5,14,3.96,26
+Bishkek,Non-heating,5,15,4.4,25
+Bishkek,Non-heating,5,16,4.68,25
+Bishkek,Non-heating,5,17,4.36,25
+Bishkek,Non-heating,5,18,5.28,29
+Bishkek,Non-heating,5,19,6.62,26
+Bishkek,Non-heating,5,20,10.08,26
+Bishkek,Non-heating,5,21,8.64,25
+Bishkek,Non-heating,5,22,9.19,27
+Bishkek,Non-heating,5,23,7.19,27
+Bishkek,Non-heating,6,0,4.96,24
+Bishkek,Non-heating,6,1,4.33,24
+Bishkek,Non-heating,6,2,3.67,24
+Bishkek,Non-heating,6,3,2.75,24
+Bishkek,Non-heating,6,4,2.19,26
+Bishkek,Non-heating,6,5,3.0,25
+Bishkek,Non-heating,6,6,2.52,25
+Bishkek,Non-heating,6,7,1.78,23
+Bishkek,Non-heating,6,8,3.88,25
+Bishkek,Non-heating,6,9,6.46,28
+Bishkek,Non-heating,6,10,7.21,24
+Bishkek,Non-heating,6,11,6.19,26
+Bishkek,Non-heating,6,12,6.0,23
+Bishkek,Non-heating,6,13,4.43,23
+Bishkek,Non-heating,6,14,3.21,28
+Bishkek,Non-heating,6,15,2.38,26
+Bishkek,Non-heating,6,16,2.18,22
+Bishkek,Non-heating,6,17,3.5,26
+Bishkek,Non-heating,6,18,3.85,26
+Bishkek,Non-heating,6,19,5.48,25
+Bishkek,Non-heating,6,20,8.12,24
+Bishkek,Non-heating,6,21,7.45,20
+Bishkek,Non-heating,6,22,10.62,24
+Bishkek,Non-heating,6,23,7.48,21
+Bishkek,Non-heating,7,0,3.82,28
+Bishkek,Non-heating,7,1,3.81,27
+Bishkek,Non-heating,7,2,3.3,30
+Bishkek,Non-heating,7,3,3.05,22
+Bishkek,Non-heating,7,4,2.07,28
+Bishkek,Non-heating,7,5,1.79,28
+Bishkek,Non-heating,7,6,1.79,28
+Bishkek,Non-heating,7,7,1.8,25
+Bishkek,Non-heating,7,8,2.52,27
+Bishkek,Non-heating,7,9,3.89,28
+Bishkek,Non-heating,7,10,5.79,24
+Bishkek,Non-heating,7,11,3.37,27
+Bishkek,Non-heating,7,12,2.56,25
+Bishkek,Non-heating,7,13,2.38,24
+Bishkek,Non-heating,7,14,2.93,28
+Bishkek,Non-heating,7,15,3.31,26
+Bishkek,Non-heating,7,16,2.73,26
+Bishkek,Non-heating,7,17,3.65,26
+Bishkek,Non-heating,7,18,3.35,26
+Bishkek,Non-heating,7,19,5.68,28
+Bishkek,Non-heating,7,20,7.88,24
+Bishkek,Non-heating,7,21,8.48,21
+Bishkek,Non-heating,7,22,7.76,25
+Bishkek,Non-heating,7,23,5.75,24
+Bishkek,Non-heating,8,0,6.15,13
+Bishkek,Non-heating,8,1,4.21,14
+Bishkek,Non-heating,8,2,4.7,20
+Bishkek,Non-heating,8,3,3.3,20
+Bishkek,Non-heating,8,4,3.06,16
+Bishkek,Non-heating,8,5,3.21,19
+Bishkek,Non-heating,8,6,3.48,21
+Bishkek,Non-heating,8,7,3.64,14
+Bishkek,Non-heating,8,8,7.0,14
+Bishkek,Non-heating,8,9,5.47,17
+Bishkek,Non-heating,8,10,7.2,15
+Bishkek,Non-heating,8,11,6.41,22
+Bishkek,Non-heating,8,12,5.8,15
+Bishkek,Non-heating,8,13,3.31,16
+Bishkek,Non-heating,8,14,4.56,16
+Bishkek,Non-heating,8,15,4.28,18
+Bishkek,Non-heating,8,16,3.62,16
+Bishkek,Non-heating,8,17,4.05,20
+Bishkek,Non-heating,8,18,3.56,18
+Bishkek,Non-heating,8,19,6.64,14
+Bishkek,Non-heating,8,20,12.4,20
+Bishkek,Non-heating,8,21,10.83,18
+Bishkek,Non-heating,8,22,11.38,13
+Bishkek,Non-heating,8,23,6.2,15
+Bishkek,Non-heating,9,0,14.16,37
+Bishkek,Non-heating,9,1,15.09,32
+Bishkek,Non-heating,9,2,14.38,39
+Bishkek,Non-heating,9,3,15.31,36
+Bishkek,Non-heating,9,4,14.91,33
+Bishkek,Non-heating,9,5,12.38,39
+Bishkek,Non-heating,9,6,12.82,39
+Bishkek,Non-heating,9,7,13.7,37
+Bishkek,Non-heating,9,8,15.44,39
+Bishkek,Non-heating,9,9,14.58,38
+Bishkek,Non-heating,9,10,15.87,38
+Bishkek,Non-heating,9,11,16.98,40
+Bishkek,Non-heating,9,12,14.26,35
+Bishkek,Non-heating,9,13,13.57,37
+Bishkek,Non-heating,9,14,12.37,35
+Bishkek,Non-heating,9,15,13.18,33
+Bishkek,Non-heating,9,16,14.0,39
+Bishkek,Non-heating,9,17,14.45,42
+Bishkek,Non-heating,9,18,14.11,35
+Bishkek,Non-heating,9,19,21.93,30
+Bishkek,Non-heating,9,20,21.94,35
+Bishkek,Non-heating,9,21,20.33,33
+Bishkek,Non-heating,9,22,15.8,40
+Bishkek,Non-heating,9,23,13.7,37
+Bishkek,Non-heating,10,0,8.71,17
+Bishkek,Non-heating,10,1,8.13,15
+Bishkek,Non-heating,10,2,8.85,13
+Bishkek,Non-heating,10,3,6.92,13
+Bishkek,Non-heating,10,4,5.5,14
+Bishkek,Non-heating,10,5,5.14,14
+Bishkek,Non-heating,10,6,6.8,15
+Bishkek,Non-heating,10,7,5.56,16
+Bishkek,Non-heating,10,8,7.58,12
+Bishkek,Non-heating,10,9,8.93,14
+Bishkek,Non-heating,10,10,9.06,16
+Bishkek,Non-heating,10,11,9.8,15
+Bishkek,Non-heating,10,12,5.93,14
+Bishkek,Non-heating,10,13,7.79,14
+Bishkek,Non-heating,10,14,7.46,13
+Bishkek,Non-heating,10,15,6.69,13
+Bishkek,Non-heating,10,16,8.3,10
+Bishkek,Non-heating,10,17,12.22,18
+Bishkek,Non-heating,10,18,12.0,15
+Bishkek,Non-heating,10,19,17.75,12
+Bishkek,Non-heating,10,20,13.13,15
+Bishkek,Non-heating,10,21,10.25,16
+Bishkek,Non-heating,10,22,10.0,15
+Bishkek,Non-heating,10,23,10.53,17
+Dushanbe,Heating (15 Oct–15 Apr),1,0,81.07,61
+Dushanbe,Heating (15 Oct–15 Apr),1,1,75.57,61
+Dushanbe,Heating (15 Oct–15 Apr),1,2,71.75,61
+Dushanbe,Heating (15 Oct–15 Apr),1,3,65.18,61
+Dushanbe,Heating (15 Oct–15 Apr),1,4,57.11,61
+Dushanbe,Heating (15 Oct–15 Apr),1,5,57.62,61
+Dushanbe,Heating (15 Oct–15 Apr),1,6,56.38,61
+Dushanbe,Heating (15 Oct–15 Apr),1,7,60.67,61
+Dushanbe,Heating (15 Oct–15 Apr),1,8,77.05,60
+Dushanbe,Heating (15 Oct–15 Apr),1,9,92.58,60
+Dushanbe,Heating (15 Oct–15 Apr),1,10,118.14,59
+Dushanbe,Heating (15 Oct–15 Apr),1,11,129.65,60
+Dushanbe,Heating (15 Oct–15 Apr),1,12,114.73,60
+Dushanbe,Heating (15 Oct–15 Apr),1,13,96.95,60
+Dushanbe,Heating (15 Oct–15 Apr),1,14,85.5,60
+Dushanbe,Heating (15 Oct–15 Apr),1,15,75.27,60
+Dushanbe,Heating (15 Oct–15 Apr),1,16,77.15,60
+Dushanbe,Heating (15 Oct–15 Apr),1,17,84.57,61
+Dushanbe,Heating (15 Oct–15 Apr),1,18,102.9,61
+Dushanbe,Heating (15 Oct–15 Apr),1,19,105.25,61
+Dushanbe,Heating (15 Oct–15 Apr),1,20,98.57,61
+Dushanbe,Heating (15 Oct–15 Apr),1,21,92.38,61
+Dushanbe,Heating (15 Oct–15 Apr),1,22,94.69,61
+Dushanbe,Heating (15 Oct–15 Apr),1,23,89.18,61
+Dushanbe,Heating (15 Oct–15 Apr),2,0,59.07,57
+Dushanbe,Heating (15 Oct–15 Apr),2,1,52.77,57
+Dushanbe,Heating (15 Oct–15 Apr),2,2,44.93,57
+Dushanbe,Heating (15 Oct–15 Apr),2,3,43.98,57
+Dushanbe,Heating (15 Oct–15 Apr),2,4,42.37,57
+Dushanbe,Heating (15 Oct–15 Apr),2,5,43.71,56
+Dushanbe,Heating (15 Oct–15 Apr),2,6,43.64,56
+Dushanbe,Heating (15 Oct–15 Apr),2,7,48.0,56
+Dushanbe,Heating (15 Oct–15 Apr),2,8,62.41,56
+Dushanbe,Heating (15 Oct–15 Apr),2,9,72.89,56
+Dushanbe,Heating (15 Oct–15 Apr),2,10,79.81,53
+Dushanbe,Heating (15 Oct–15 Apr),2,11,72.38,56
+Dushanbe,Heating (15 Oct–15 Apr),2,12,59.36,56
+Dushanbe,Heating (15 Oct–15 Apr),2,13,55.34,56
+Dushanbe,Heating (15 Oct–15 Apr),2,14,45.5,56
+Dushanbe,Heating (15 Oct–15 Apr),2,15,41.62,56
+Dushanbe,Heating (15 Oct–15 Apr),2,16,40.3,56
+Dushanbe,Heating (15 Oct–15 Apr),2,17,44.84,56
+Dushanbe,Heating (15 Oct–15 Apr),2,18,58.75,56
+Dushanbe,Heating (15 Oct–15 Apr),2,19,71.14,56
+Dushanbe,Heating (15 Oct–15 Apr),2,20,73.55,56
+Dushanbe,Heating (15 Oct–15 Apr),2,21,72.34,56
+Dushanbe,Heating (15 Oct–15 Apr),2,22,68.75,56
+Dushanbe,Heating (15 Oct–15 Apr),2,23,68.77,57
+Dushanbe,Heating (15 Oct–15 Apr),3,0,36.18,55
+Dushanbe,Heating (15 Oct–15 Apr),3,1,30.25,55
+Dushanbe,Heating (15 Oct–15 Apr),3,2,29.53,55
+Dushanbe,Heating (15 Oct–15 Apr),3,3,29.72,54
+Dushanbe,Heating (15 Oct–15 Apr),3,4,32.17,54
+Dushanbe,Heating (15 Oct–15 Apr),3,5,34.78,54
+Dushanbe,Heating (15 Oct–15 Apr),3,6,39.87,54
+Dushanbe,Heating (15 Oct–15 Apr),3,7,42.17,53
+Dushanbe,Heating (15 Oct–15 Apr),3,8,44.82,55
+Dushanbe,Heating (15 Oct–15 Apr),3,9,47.07,54
+Dushanbe,Heating (15 Oct–15 Apr),3,10,42.36,50
+Dushanbe,Heating (15 Oct–15 Apr),3,11,40.69,55
+Dushanbe,Heating (15 Oct–15 Apr),3,12,38.25,55
+Dushanbe,Heating (15 Oct–15 Apr),3,13,36.36,55
+Dushanbe,Heating (15 Oct–15 Apr),3,14,33.4,55
+Dushanbe,Heating (15 Oct–15 Apr),3,15,29.51,55
+Dushanbe,Heating (15 Oct–15 Apr),3,16,27.58,55
+Dushanbe,Heating (15 Oct–15 Apr),3,17,28.04,55
+Dushanbe,Heating (15 Oct–15 Apr),3,18,38.49,55
+Dushanbe,Heating (15 Oct–15 Apr),3,19,45.67,55
+Dushanbe,Heating (15 Oct–15 Apr),3,20,46.15,54
+Dushanbe,Heating (15 Oct–15 Apr),3,21,44.6,55
+Dushanbe,Heating (15 Oct–15 Apr),3,22,43.24,54
+Dushanbe,Heating (15 Oct–15 Apr),3,23,39.43,53
+Dushanbe,Heating (15 Oct–15 Apr),4,0,17.48,29
+Dushanbe,Heating (15 Oct–15 Apr),4,1,18.76,29
+Dushanbe,Heating (15 Oct–15 Apr),4,2,18.17,29
+Dushanbe,Heating (15 Oct–15 Apr),4,3,17.59,29
+Dushanbe,Heating (15 Oct–15 Apr),4,4,18.21,29
+Dushanbe,Heating (15 Oct–15 Apr),4,5,17.62,29
+Dushanbe,Heating (15 Oct–15 Apr),4,6,18.59,29
+Dushanbe,Heating (15 Oct–15 Apr),4,7,21.79,29
+Dushanbe,Heating (15 Oct–15 Apr),4,8,23.24,29
+Dushanbe,Heating (15 Oct–15 Apr),4,9,22.93,29
+Dushanbe,Heating (15 Oct–15 Apr),4,10,21.93,29
+Dushanbe,Heating (15 Oct–15 Apr),4,11,19.48,29
+Dushanbe,Heating (15 Oct–15 Apr),4,12,18.38,29
+Dushanbe,Heating (15 Oct–15 Apr),4,13,19.28,29
+Dushanbe,Heating (15 Oct–15 Apr),4,14,16.46,28
+Dushanbe,Heating (15 Oct–15 Apr),4,15,16.14,28
+Dushanbe,Heating (15 Oct–15 Apr),4,16,16.0,30
+Dushanbe,Heating (15 Oct–15 Apr),4,17,16.57,30
+Dushanbe,Heating (15 Oct–15 Apr),4,18,19.3,30
+Dushanbe,Heating (15 Oct–15 Apr),4,19,22.53,30
+Dushanbe,Heating (15 Oct–15 Apr),4,20,23.7,30
+Dushanbe,Heating (15 Oct–15 Apr),4,21,25.3,30
+Dushanbe,Heating (15 Oct–15 Apr),4,22,24.67,30
+Dushanbe,Heating (15 Oct–15 Apr),4,23,20.0,30
+Dushanbe,Heating (15 Oct–15 Apr),10,0,59.2,49
+Dushanbe,Heating (15 Oct–15 Apr),10,1,67.49,49
+Dushanbe,Heating (15 Oct–15 Apr),10,2,55.73,49
+Dushanbe,Heating (15 Oct–15 Apr),10,3,53.53,49
+Dushanbe,Heating (15 Oct–15 Apr),10,4,46.14,49
+Dushanbe,Heating (15 Oct–15 Apr),10,5,44.06,49
+Dushanbe,Heating (15 Oct–15 Apr),10,6,43.78,49
+Dushanbe,Heating (15 Oct–15 Apr),10,7,46.37,49
+Dushanbe,Heating (15 Oct–15 Apr),10,8,57.59,49
+Dushanbe,Heating (15 Oct–15 Apr),10,9,66.57,49
+Dushanbe,Heating (15 Oct–15 Apr),10,10,63.35,49
+Dushanbe,Heating (15 Oct–15 Apr),10,11,70.98,48
+Dushanbe,Heating (15 Oct–15 Apr),10,12,63.33,49
+Dushanbe,Heating (15 Oct–15 Apr),10,13,51.51,49
+Dushanbe,Heating (15 Oct–15 Apr),10,14,46.49,49
+Dushanbe,Heating (15 Oct–15 Apr),10,15,43.59,49
+Dushanbe,Heating (15 Oct–15 Apr),10,16,41.17,48
+Dushanbe,Heating (15 Oct–15 Apr),10,17,47.77,48
+Dushanbe,Heating (15 Oct–15 Apr),10,18,52.46,48
+Dushanbe,Heating (15 Oct–15 Apr),10,19,55.81,47
+Dushanbe,Heating (15 Oct–15 Apr),10,20,74.52,48
+Dushanbe,Heating (15 Oct–15 Apr),10,21,67.23,47
+Dushanbe,Heating (15 Oct–15 Apr),10,22,67.6,48
+Dushanbe,Heating (15 Oct–15 Apr),10,23,64.71,48
+Dushanbe,Heating (15 Oct–15 Apr),11,0,56.15,53
+Dushanbe,Heating (15 Oct–15 Apr),11,1,52.09,53
+Dushanbe,Heating (15 Oct–15 Apr),11,2,52.23,53
+Dushanbe,Heating (15 Oct–15 Apr),11,3,51.19,53
+Dushanbe,Heating (15 Oct–15 Apr),11,4,47.38,53
+Dushanbe,Heating (15 Oct–15 Apr),11,5,42.3,54
+Dushanbe,Heating (15 Oct–15 Apr),11,6,42.52,54
+Dushanbe,Heating (15 Oct–15 Apr),11,7,47.31,54
+Dushanbe,Heating (15 Oct–15 Apr),11,8,54.24,54
+Dushanbe,Heating (15 Oct–15 Apr),11,9,56.19,54
+Dushanbe,Heating (15 Oct–15 Apr),11,10,63.74,53
+Dushanbe,Heating (15 Oct–15 Apr),11,11,62.38,55
+Dushanbe,Heating (15 Oct–15 Apr),11,12,59.65,55
+Dushanbe,Heating (15 Oct–15 Apr),11,13,53.31,55
+Dushanbe,Heating (15 Oct–15 Apr),11,14,46.83,54
+Dushanbe,Heating (15 Oct–15 Apr),11,15,46.09,54
+Dushanbe,Heating (15 Oct–15 Apr),11,16,50.26,54
+Dushanbe,Heating (15 Oct–15 Apr),11,17,64.28,54
+Dushanbe,Heating (15 Oct–15 Apr),11,18,68.61,54
+Dushanbe,Heating (15 Oct–15 Apr),11,19,73.78,54
+Dushanbe,Heating (15 Oct–15 Apr),11,20,65.13,54
+Dushanbe,Heating (15 Oct–15 Apr),11,21,62.48,54
+Dushanbe,Heating (15 Oct–15 Apr),11,22,59.8,54
+Dushanbe,Heating (15 Oct–15 Apr),11,23,56.61,54
+Dushanbe,Heating (15 Oct–15 Apr),12,0,85.52,62
+Dushanbe,Heating (15 Oct–15 Apr),12,1,75.16,62
+Dushanbe,Heating (15 Oct–15 Apr),12,2,74.06,62
+Dushanbe,Heating (15 Oct–15 Apr),12,3,71.76,62
+Dushanbe,Heating (15 Oct–15 Apr),12,4,66.29,62
+Dushanbe,Heating (15 Oct–15 Apr),12,5,67.61,62
+Dushanbe,Heating (15 Oct–15 Apr),12,6,68.31,62
+Dushanbe,Heating (15 Oct–15 Apr),12,7,81.18,62
+Dushanbe,Heating (15 Oct–15 Apr),12,8,98.68,62
+Dushanbe,Heating (15 Oct–15 Apr),12,9,120.9,62
+Dushanbe,Heating (15 Oct–15 Apr),12,10,134.05,57
+Dushanbe,Heating (15 Oct–15 Apr),12,11,148.31,62
+Dushanbe,Heating (15 Oct–15 Apr),12,12,125.82,61
+Dushanbe,Heating (15 Oct–15 Apr),12,13,112.21,62
+Dushanbe,Heating (15 Oct–15 Apr),12,14,96.76,62
+Dushanbe,Heating (15 Oct–15 Apr),12,15,80.62,61
+Dushanbe,Heating (15 Oct–15 Apr),12,16,98.1,62
+Dushanbe,Heating (15 Oct–15 Apr),12,17,116.65,62
+Dushanbe,Heating (15 Oct–15 Apr),12,18,136.45,62
+Dushanbe,Heating (15 Oct–15 Apr),12,19,133.29,62
+Dushanbe,Heating (15 Oct–15 Apr),12,20,116.74,62
+Dushanbe,Heating (15 Oct–15 Apr),12,21,107.06,62
+Dushanbe,Heating (15 Oct–15 Apr),12,22,99.43,61
+Dushanbe,Heating (15 Oct–15 Apr),12,23,93.97,62
+Dushanbe,Non-heating,4,0,30.83,30
+Dushanbe,Non-heating,4,1,54.73,30
+Dushanbe,Non-heating,4,2,55.0,30
+Dushanbe,Non-heating,4,3,48.57,30
+Dushanbe,Non-heating,4,4,47.13,30
+Dushanbe,Non-heating,4,5,43.73,30
+Dushanbe,Non-heating,4,6,43.03,30
+Dushanbe,Non-heating,4,7,34.57,30
+Dushanbe,Non-heating,4,8,36.47,30
+Dushanbe,Non-heating,4,9,36.87,30
+Dushanbe,Non-heating,4,10,37.4,30
+Dushanbe,Non-heating,4,11,35.47,30
+Dushanbe,Non-heating,4,12,33.07,30
+Dushanbe,Non-heating,4,13,31.67,30
+Dushanbe,Non-heating,4,14,27.8,30
+Dushanbe,Non-heating,4,15,25.5,30
+Dushanbe,Non-heating,4,16,24.8,30
+Dushanbe,Non-heating,4,17,22.43,30
+Dushanbe,Non-heating,4,18,21.73,30
+Dushanbe,Non-heating,4,19,21.9,29
+Dushanbe,Non-heating,4,20,23.67,30
+Dushanbe,Non-heating,4,21,23.63,30
+Dushanbe,Non-heating,4,22,27.5,30
+Dushanbe,Non-heating,4,23,27.87,30
+Dushanbe,Non-heating,5,0,43.67,61
+Dushanbe,Non-heating,5,1,42.72,61
+Dushanbe,Non-heating,5,2,39.9,60
+Dushanbe,Non-heating,5,3,39.08,59
+Dushanbe,Non-heating,5,4,39.07,59
+Dushanbe,Non-heating,5,5,35.78,60
+Dushanbe,Non-heating,5,6,36.92,60
+Dushanbe,Non-heating,5,7,42.47,60
+Dushanbe,Non-heating,5,8,46.43,60
+Dushanbe,Non-heating,5,9,50.43,60
+Dushanbe,Non-heating,5,10,48.53,60
+Dushanbe,Non-heating,5,11,46.73,60
+Dushanbe,Non-heating,5,12,45.35,60
+Dushanbe,Non-heating,5,13,43.28,60
+Dushanbe,Non-heating,5,14,43.1,60
+Dushanbe,Non-heating,5,15,41.05,60
+Dushanbe,Non-heating,5,16,44.5,60
+Dushanbe,Non-heating,5,17,46.92,60
+Dushanbe,Non-heating,5,18,46.5,60
+Dushanbe,Non-heating,5,19,49.2,61
+Dushanbe,Non-heating,5,20,50.92,61
+Dushanbe,Non-heating,5,21,46.13,61
+Dushanbe,Non-heating,5,22,43.3,61
+Dushanbe,Non-heating,5,23,42.77,61
+Dushanbe,Non-heating,6,0,47.28,60
+Dushanbe,Non-heating,6,1,45.72,60
+Dushanbe,Non-heating,6,2,41.88,59
+Dushanbe,Non-heating,6,3,41.2,59
+Dushanbe,Non-heating,6,4,40.95,59
+Dushanbe,Non-heating,6,5,40.14,59
+Dushanbe,Non-heating,6,6,41.03,59
+Dushanbe,Non-heating,6,7,42.37,59
+Dushanbe,Non-heating,6,8,45.64,59
+Dushanbe,Non-heating,6,9,47.75,59
+Dushanbe,Non-heating,6,10,44.78,60
+Dushanbe,Non-heating,6,11,41.68,60
+Dushanbe,Non-heating,6,12,39.43,60
+Dushanbe,Non-heating,6,13,38.67,60
+Dushanbe,Non-heating,6,14,37.08,60
+Dushanbe,Non-heating,6,15,37.59,59
+Dushanbe,Non-heating,6,16,35.5,60
+Dushanbe,Non-heating,6,17,36.63,60
+Dushanbe,Non-heating,6,18,36.68,60
+Dushanbe,Non-heating,6,19,40.98,59
+Dushanbe,Non-heating,6,20,44.78,60
+Dushanbe,Non-heating,6,21,46.23,60
+Dushanbe,Non-heating,6,22,47.12,60
+Dushanbe,Non-heating,6,23,49.22,60
+Dushanbe,Non-heating,7,0,49.48,61
+Dushanbe,Non-heating,7,1,47.7,61
+Dushanbe,Non-heating,7,2,45.87,61
+Dushanbe,Non-heating,7,3,44.33,61
+Dushanbe,Non-heating,7,4,47.23,60
+Dushanbe,Non-heating,7,5,49.77,61
+Dushanbe,Non-heating,7,6,48.92,61
+Dushanbe,Non-heating,7,7,52.52,60
+Dushanbe,Non-heating,7,8,61.62,60
+Dushanbe,Non-heating,7,9,62.57,61
+Dushanbe,Non-heating,7,10,55.97,60
+Dushanbe,Non-heating,7,11,51.75,61
+Dushanbe,Non-heating,7,12,45.92,62
+Dushanbe,Non-heating,7,13,43.69,62
+Dushanbe,Non-heating,7,14,40.74,62
+Dushanbe,Non-heating,7,15,43.08,61
+Dushanbe,Non-heating,7,16,43.38,61
+Dushanbe,Non-heating,7,17,39.16,61
+Dushanbe,Non-heating,7,18,38.13,61
+Dushanbe,Non-heating,7,19,45.26,61
+Dushanbe,Non-heating,7,20,46.3,61
+Dushanbe,Non-heating,7,21,49.23,60
+Dushanbe,Non-heating,7,22,49.72,61
+Dushanbe,Non-heating,7,23,49.9,61
+Dushanbe,Non-heating,8,0,47.33,57
+Dushanbe,Non-heating,8,1,45.91,56
+Dushanbe,Non-heating,8,2,46.3,57
+Dushanbe,Non-heating,8,3,50.84,57
+Dushanbe,Non-heating,8,4,53.07,55
+Dushanbe,Non-heating,8,5,53.93,57
+Dushanbe,Non-heating,8,6,58.7,57
+Dushanbe,Non-heating,8,7,73.3,57
+Dushanbe,Non-heating,8,8,71.46,57
+Dushanbe,Non-heating,8,9,68.46,57
+Dushanbe,Non-heating,8,10,61.96,57
+Dushanbe,Non-heating,8,11,50.25,55
+Dushanbe,Non-heating,8,12,45.84,55
+Dushanbe,Non-heating,8,13,43.32,56
+Dushanbe,Non-heating,8,14,40.86,56
+Dushanbe,Non-heating,8,15,37.71,56
+Dushanbe,Non-heating,8,16,34.44,55
+Dushanbe,Non-heating,8,17,33.2,56
+Dushanbe,Non-heating,8,18,36.7,56
+Dushanbe,Non-heating,8,19,35.75,56
+Dushanbe,Non-heating,8,20,38.74,57
+Dushanbe,Non-heating,8,21,39.96,57
+Dushanbe,Non-heating,8,22,44.89,57
+Dushanbe,Non-heating,8,23,46.77,57
+Dushanbe,Non-heating,9,0,60.93,83
+Dushanbe,Non-heating,9,1,60.62,84
+Dushanbe,Non-heating,9,2,63.32,85
+Dushanbe,Non-heating,9,3,60.47,85
+Dushanbe,Non-heating,9,4,60.14,83
+Dushanbe,Non-heating,9,5,67.25,85
+Dushanbe,Non-heating,9,6,68.54,85
+Dushanbe,Non-heating,9,7,74.61,85
+Dushanbe,Non-heating,9,8,74.48,84
+Dushanbe,Non-heating,9,9,77.89,84
+Dushanbe,Non-heating,9,10,73.02,84
+Dushanbe,Non-heating,9,11,71.57,82
+Dushanbe,Non-heating,9,12,66.72,82
+Dushanbe,Non-heating,9,13,60.35,82
+Dushanbe,Non-heating,9,14,55.68,81
+Dushanbe,Non-heating,9,15,51.15,82
+Dushanbe,Non-heating,9,16,52.45,82
+Dushanbe,Non-heating,9,17,54.69,84
+Dushanbe,Non-heating,9,18,53.26,84
+Dushanbe,Non-heating,9,19,52.4,85
+Dushanbe,Non-heating,9,20,57.02,85
+Dushanbe,Non-heating,9,21,58.81,85
+Dushanbe,Non-heating,9,22,61.64,85
+Dushanbe,Non-heating,9,23,62.08,85
+Dushanbe,Non-heating,10,0,47.9,42
+Dushanbe,Non-heating,10,1,44.4,42
+Dushanbe,Non-heating,10,2,41.02,42
+Dushanbe,Non-heating,10,3,54.88,42
+Dushanbe,Non-heating,10,4,48.62,42
+Dushanbe,Non-heating,10,5,47.45,42
+Dushanbe,Non-heating,10,6,42.95,42
+Dushanbe,Non-heating,10,7,45.0,42
+Dushanbe,Non-heating,10,8,44.83,42
+Dushanbe,Non-heating,10,9,54.6,42
+Dushanbe,Non-heating,10,10,55.12,42
+Dushanbe,Non-heating,10,11,54.17,42
+Dushanbe,Non-heating,10,12,48.98,42
+Dushanbe,Non-heating,10,13,40.6,42
+Dushanbe,Non-heating,10,14,34.26,42
+Dushanbe,Non-heating,10,15,29.98,42
+Dushanbe,Non-heating,10,16,31.62,42
+Dushanbe,Non-heating,10,17,41.86,42
+Dushanbe,Non-heating,10,18,41.55,42
+Dushanbe,Non-heating,10,19,40.4,42
+Dushanbe,Non-heating,10,20,45.6,42
+Dushanbe,Non-heating,10,21,43.71,42
+Dushanbe,Non-heating,10,22,47.1,42
+Dushanbe,Non-heating,10,23,47.12,42
+Tashkent,Heating (15 Oct–15 Apr),1,0,79.61,61
+Tashkent,Heating (15 Oct–15 Apr),1,1,85.34,61
+Tashkent,Heating (15 Oct–15 Apr),1,2,83.55,60
+Tashkent,Heating (15 Oct–15 Apr),1,3,82.85,62
+Tashkent,Heating (15 Oct–15 Apr),1,4,80.0,62
+Tashkent,Heating (15 Oct–15 Apr),1,5,78.46,59
+Tashkent,Heating (15 Oct–15 Apr),1,6,73.08,60
+Tashkent,Heating (15 Oct–15 Apr),1,7,73.66,59
+Tashkent,Heating (15 Oct–15 Apr),1,8,71.9,61
+Tashkent,Heating (15 Oct–15 Apr),1,9,68.56,62
+Tashkent,Heating (15 Oct–15 Apr),1,10,65.0,62
+Tashkent,Heating (15 Oct–15 Apr),1,11,57.69,61
+Tashkent,Heating (15 Oct–15 Apr),1,12,56.59,58
+Tashkent,Heating (15 Oct–15 Apr),1,13,53.33,61
+Tashkent,Heating (15 Oct–15 Apr),1,14,55.62,60
+Tashkent,Heating (15 Oct–15 Apr),1,15,53.76,62
+Tashkent,Heating (15 Oct–15 Apr),1,16,53.67,60
+Tashkent,Heating (15 Oct–15 Apr),1,17,53.95,60
+Tashkent,Heating (15 Oct–15 Apr),1,18,54.97,61
+Tashkent,Heating (15 Oct–15 Apr),1,19,59.98,60
+Tashkent,Heating (15 Oct–15 Apr),1,20,57.69,62
+Tashkent,Heating (15 Oct–15 Apr),1,21,64.51,61
+Tashkent,Heating (15 Oct–15 Apr),1,22,69.61,61
+Tashkent,Heating (15 Oct–15 Apr),1,23,72.84,61
+Tashkent,Heating (15 Oct–15 Apr),2,0,57.76,54
+Tashkent,Heating (15 Oct–15 Apr),2,1,59.94,53
+Tashkent,Heating (15 Oct–15 Apr),2,2,51.64,53
+Tashkent,Heating (15 Oct–15 Apr),2,3,52.83,53
+Tashkent,Heating (15 Oct–15 Apr),2,4,57.39,54
+Tashkent,Heating (15 Oct–15 Apr),2,5,58.89,53
+Tashkent,Heating (15 Oct–15 Apr),2,6,58.81,53
+Tashkent,Heating (15 Oct–15 Apr),2,7,61.42,53
+Tashkent,Heating (15 Oct–15 Apr),2,8,58.69,52
+Tashkent,Heating (15 Oct–15 Apr),2,9,58.66,53
+Tashkent,Heating (15 Oct–15 Apr),2,10,49.94,53
+Tashkent,Heating (15 Oct–15 Apr),2,11,43.35,52
+Tashkent,Heating (15 Oct–15 Apr),2,12,39.12,52
+Tashkent,Heating (15 Oct–15 Apr),2,13,39.8,51
+Tashkent,Heating (15 Oct–15 Apr),2,14,37.32,47
+Tashkent,Heating (15 Oct–15 Apr),2,15,34.77,52
+Tashkent,Heating (15 Oct–15 Apr),2,16,36.17,53
+Tashkent,Heating (15 Oct–15 Apr),2,17,37.08,51
+Tashkent,Heating (15 Oct–15 Apr),2,18,42.31,49
+Tashkent,Heating (15 Oct–15 Apr),2,19,46.85,52
+Tashkent,Heating (15 Oct–15 Apr),2,20,57.73,52
+Tashkent,Heating (15 Oct–15 Apr),2,21,61.85,52
+Tashkent,Heating (15 Oct–15 Apr),2,22,59.02,52
+Tashkent,Heating (15 Oct–15 Apr),2,23,56.87,54
+Tashkent,Heating (15 Oct–15 Apr),3,0,29.23,31
+Tashkent,Heating (15 Oct–15 Apr),3,1,33.06,31
+Tashkent,Heating (15 Oct–15 Apr),3,2,29.4,30
+Tashkent,Heating (15 Oct–15 Apr),3,3,29.2,30
+Tashkent,Heating (15 Oct–15 Apr),3,4,30.07,29
+Tashkent,Heating (15 Oct–15 Apr),3,5,28.96,28
+Tashkent,Heating (15 Oct–15 Apr),3,6,34.03,29
+Tashkent,Heating (15 Oct–15 Apr),3,7,38.59,29
+Tashkent,Heating (15 Oct–15 Apr),3,8,37.06,31
+Tashkent,Heating (15 Oct–15 Apr),3,9,33.1,31
+Tashkent,Heating (15 Oct–15 Apr),3,10,30.5,30
+Tashkent,Heating (15 Oct–15 Apr),3,11,29.83,29
+Tashkent,Heating (15 Oct–15 Apr),3,12,38.14,21
+Tashkent,Heating (15 Oct–15 Apr),3,13,16.32,28
+Tashkent,Heating (15 Oct–15 Apr),3,14,20.65,23
+Tashkent,Heating (15 Oct–15 Apr),3,15,17.1,31
+Tashkent,Heating (15 Oct–15 Apr),3,16,14.42,31
+Tashkent,Heating (15 Oct–15 Apr),3,17,14.86,29
+Tashkent,Heating (15 Oct–15 Apr),3,18,14.57,23
+Tashkent,Heating (15 Oct–15 Apr),3,19,18.14,29
+Tashkent,Heating (15 Oct–15 Apr),3,20,22.68,31
+Tashkent,Heating (15 Oct–15 Apr),3,21,25.47,30
+Tashkent,Heating (15 Oct–15 Apr),3,22,27.94,31
+Tashkent,Heating (15 Oct–15 Apr),3,23,29.69,29
+Tashkent,Heating (15 Oct–15 Apr),4,0,37.93,15
+Tashkent,Heating (15 Oct–15 Apr),4,1,37.47,15
+Tashkent,Heating (15 Oct–15 Apr),4,2,34.53,15
+Tashkent,Heating (15 Oct–15 Apr),4,3,38.13,15
+Tashkent,Heating (15 Oct–15 Apr),4,4,36.73,15
+Tashkent,Heating (15 Oct–15 Apr),4,5,28.13,15
+Tashkent,Heating (15 Oct–15 Apr),4,6,26.53,15
+Tashkent,Heating (15 Oct–15 Apr),4,7,27.67,15
+Tashkent,Heating (15 Oct–15 Apr),4,8,28.53,15
+Tashkent,Heating (15 Oct–15 Apr),4,9,20.67,15
+Tashkent,Heating (15 Oct–15 Apr),4,10,19.6,15
+Tashkent,Heating (15 Oct–15 Apr),4,11,21.07,14
+Tashkent,Heating (15 Oct–15 Apr),4,12,20.56,9
+Tashkent,Heating (15 Oct–15 Apr),4,13,16.4,15
+Tashkent,Heating (15 Oct–15 Apr),4,14,12.47,15
+Tashkent,Heating (15 Oct–15 Apr),4,15,13.07,15
+Tashkent,Heating (15 Oct–15 Apr),4,16,14.2,15
+Tashkent,Heating (15 Oct–15 Apr),4,17,12.33,15
+Tashkent,Heating (15 Oct–15 Apr),4,18,16.09,11
+Tashkent,Heating (15 Oct–15 Apr),4,19,15.4,15
+Tashkent,Heating (15 Oct–15 Apr),4,20,21.53,15
+Tashkent,Heating (15 Oct–15 Apr),4,21,28.53,15
+Tashkent,Heating (15 Oct–15 Apr),4,22,30.87,15
+Tashkent,Heating (15 Oct–15 Apr),4,23,35.47,15
+Tashkent,Heating (15 Oct–15 Apr),10,0,52.79,33
+Tashkent,Heating (15 Oct–15 Apr),10,1,52.27,33
+Tashkent,Heating (15 Oct–15 Apr),10,2,46.7,33
+Tashkent,Heating (15 Oct–15 Apr),10,3,45.28,32
+Tashkent,Heating (15 Oct–15 Apr),10,4,43.72,32
+Tashkent,Heating (15 Oct–15 Apr),10,5,43.73,33
+Tashkent,Heating (15 Oct–15 Apr),10,6,43.61,33
+Tashkent,Heating (15 Oct–15 Apr),10,7,41.61,33
+Tashkent,Heating (15 Oct–15 Apr),10,8,34.24,34
+Tashkent,Heating (15 Oct–15 Apr),10,9,32.45,33
+Tashkent,Heating (15 Oct–15 Apr),10,10,26.74,34
+Tashkent,Heating (15 Oct–15 Apr),10,11,22.44,34
+Tashkent,Heating (15 Oct–15 Apr),10,12,23.15,34
+Tashkent,Heating (15 Oct–15 Apr),10,13,23.65,34
+Tashkent,Heating (15 Oct–15 Apr),10,14,23.74,34
+Tashkent,Heating (15 Oct–15 Apr),10,15,23.06,34
+Tashkent,Heating (15 Oct–15 Apr),10,16,21.06,34
+Tashkent,Heating (15 Oct–15 Apr),10,17,23.56,32
+Tashkent,Heating (15 Oct–15 Apr),10,18,27.81,32
+Tashkent,Heating (15 Oct–15 Apr),10,19,38.18,34
+Tashkent,Heating (15 Oct–15 Apr),10,20,45.5,34
+Tashkent,Heating (15 Oct–15 Apr),10,21,49.64,33
+Tashkent,Heating (15 Oct–15 Apr),10,22,51.91,34
+Tashkent,Heating (15 Oct–15 Apr),10,23,53.53,34
+Tashkent,Heating (15 Oct–15 Apr),11,0,74.4,45
+Tashkent,Heating (15 Oct–15 Apr),11,1,74.36,44
+Tashkent,Heating (15 Oct–15 Apr),11,2,66.37,43
+Tashkent,Heating (15 Oct–15 Apr),11,3,57.95,43
+Tashkent,Heating (15 Oct–15 Apr),11,4,59.07,43
+Tashkent,Heating (15 Oct–15 Apr),11,5,60.23,43
+Tashkent,Heating (15 Oct–15 Apr),11,6,57.93,43
+Tashkent,Heating (15 Oct–15 Apr),11,7,53.8,44
+Tashkent,Heating (15 Oct–15 Apr),11,8,53.32,44
+Tashkent,Heating (15 Oct–15 Apr),11,9,47.7,43
+Tashkent,Heating (15 Oct–15 Apr),11,10,42.77,43
+Tashkent,Heating (15 Oct–15 Apr),11,11,37.78,41
+Tashkent,Heating (15 Oct–15 Apr),11,12,35.49,43
+Tashkent,Heating (15 Oct–15 Apr),11,13,35.05,41
+Tashkent,Heating (15 Oct–15 Apr),11,14,37.52,42
+Tashkent,Heating (15 Oct–15 Apr),11,15,35.49,43
+Tashkent,Heating (15 Oct–15 Apr),11,16,35.22,41
+Tashkent,Heating (15 Oct–15 Apr),11,17,36.29,42
+Tashkent,Heating (15 Oct–15 Apr),11,18,40.86,42
+Tashkent,Heating (15 Oct–15 Apr),11,19,45.2,40
+Tashkent,Heating (15 Oct–15 Apr),11,20,60.93,42
+Tashkent,Heating (15 Oct–15 Apr),11,21,57.34,44
+Tashkent,Heating (15 Oct–15 Apr),11,22,56.35,43
+Tashkent,Heating (15 Oct–15 Apr),11,23,60.8,45
+Tashkent,Heating (15 Oct–15 Apr),12,0,113.77,52
+Tashkent,Heating (15 Oct–15 Apr),12,1,103.39,51
+Tashkent,Heating (15 Oct–15 Apr),12,2,104.27,51
+Tashkent,Heating (15 Oct–15 Apr),12,3,100.25,52
+Tashkent,Heating (15 Oct–15 Apr),12,4,99.24,51
+Tashkent,Heating (15 Oct–15 Apr),12,5,104.68,50
+Tashkent,Heating (15 Oct–15 Apr),12,6,107.12,49
+Tashkent,Heating (15 Oct–15 Apr),12,7,103.37,49
+Tashkent,Heating (15 Oct–15 Apr),12,8,100.98,50
+Tashkent,Heating (15 Oct–15 Apr),12,9,98.08,51
+Tashkent,Heating (15 Oct–15 Apr),12,10,82.11,47
+Tashkent,Heating (15 Oct–15 Apr),12,11,68.59,46
+Tashkent,Heating (15 Oct–15 Apr),12,12,79.14,50
+Tashkent,Heating (15 Oct–15 Apr),12,13,75.68,50
+Tashkent,Heating (15 Oct–15 Apr),12,14,67.52,50
+Tashkent,Heating (15 Oct–15 Apr),12,15,65.34,50
+Tashkent,Heating (15 Oct–15 Apr),12,16,66.0,51
+Tashkent,Heating (15 Oct–15 Apr),12,17,63.41,51
+Tashkent,Heating (15 Oct–15 Apr),12,18,65.96,51
+Tashkent,Heating (15 Oct–15 Apr),12,19,71.29,51
+Tashkent,Heating (15 Oct–15 Apr),12,20,81.92,52
+Tashkent,Heating (15 Oct–15 Apr),12,21,90.16,50
+Tashkent,Heating (15 Oct–15 Apr),12,22,96.5,52
+Tashkent,Heating (15 Oct–15 Apr),12,23,112.06,52
+Tashkent,Non-heating,4,0,22.8,15
+Tashkent,Non-heating,4,1,24.29,14
+Tashkent,Non-heating,4,2,23.6,15
+Tashkent,Non-heating,4,3,18.14,14
+Tashkent,Non-heating,4,4,16.73,15
+Tashkent,Non-heating,4,5,17.33,15
+Tashkent,Non-heating,4,6,19.2,15
+Tashkent,Non-heating,4,7,19.4,15
+Tashkent,Non-heating,4,8,20.8,15
+Tashkent,Non-heating,4,9,17.2,15
+Tashkent,Non-heating,4,10,15.73,15
+Tashkent,Non-heating,4,11,15.53,15
+Tashkent,Non-heating,4,12,12.53,15
+Tashkent,Non-heating,4,13,11.47,15
+Tashkent,Non-heating,4,14,9.36,14
+Tashkent,Non-heating,4,15,8.07,15
+Tashkent,Non-heating,4,16,7.67,15
+Tashkent,Non-heating,4,17,8.0,15
+Tashkent,Non-heating,4,18,8.27,11
+Tashkent,Non-heating,4,19,10.86,14
+Tashkent,Non-heating,4,20,14.5,14
+Tashkent,Non-heating,4,21,18.93,14
+Tashkent,Non-heating,4,22,21.53,15
+Tashkent,Non-heating,4,23,25.13,15
+Tashkent,Non-heating,5,0,16.66,29
+Tashkent,Non-heating,5,1,16.93,29
+Tashkent,Non-heating,5,2,14.9,29
+Tashkent,Non-heating,5,3,14.0,29
+Tashkent,Non-heating,5,4,13.33,27
+Tashkent,Non-heating,5,5,11.7,27
+Tashkent,Non-heating,5,6,11.14,28
+Tashkent,Non-heating,5,7,12.83,29
+Tashkent,Non-heating,5,8,13.41,29
+Tashkent,Non-heating,5,9,14.93,29
+Tashkent,Non-heating,5,10,13.1,29
+Tashkent,Non-heating,5,11,12.28,29
+Tashkent,Non-heating,5,12,13.62,26
+Tashkent,Non-heating,5,13,13.07,29
+Tashkent,Non-heating,5,14,11.96,27
+Tashkent,Non-heating,5,15,11.54,28
+Tashkent,Non-heating,5,16,12.14,28
+Tashkent,Non-heating,5,17,11.17,29
+Tashkent,Non-heating,5,18,12.0,19
+Tashkent,Non-heating,5,19,11.25,28
+Tashkent,Non-heating,5,20,14.97,29
+Tashkent,Non-heating,5,21,18.76,29
+Tashkent,Non-heating,5,22,19.55,29
+Tashkent,Non-heating,5,23,19.79,29
+Tashkent,Non-heating,6,0,18.83,30
+Tashkent,Non-heating,6,1,16.83,30
+Tashkent,Non-heating,6,2,12.93,30
+Tashkent,Non-heating,6,3,12.97,29
+Tashkent,Non-heating,6,4,11.45,29
+Tashkent,Non-heating,6,5,10.8,30
+Tashkent,Non-heating,6,6,11.57,30
+Tashkent,Non-heating,6,7,11.77,30
+Tashkent,Non-heating,6,8,11.21,29
+Tashkent,Non-heating,6,9,13.33,30
+Tashkent,Non-heating,6,10,14.33,30
+Tashkent,Non-heating,6,11,14.62,29
+Tashkent,Non-heating,6,12,12.87,15
+Tashkent,Non-heating,6,13,13.5,30
+Tashkent,Non-heating,6,14,10.45,29
+Tashkent,Non-heating,6,15,10.4,30
+Tashkent,Non-heating,6,16,9.45,29
+Tashkent,Non-heating,6,17,11.5,30
+Tashkent,Non-heating,6,18,10.22,23
+Tashkent,Non-heating,6,19,12.31,29
+Tashkent,Non-heating,6,20,16.03,30
+Tashkent,Non-heating,6,21,18.8,30
+Tashkent,Non-heating,6,22,20.27,30
+Tashkent,Non-heating,6,23,22.1,30
+Tashkent,Non-heating,7,0,19.16,31
+Tashkent,Non-heating,7,1,17.03,31
+Tashkent,Non-heating,7,2,13.03,31
+Tashkent,Non-heating,7,3,11.74,31
+Tashkent,Non-heating,7,4,12.3,30
+Tashkent,Non-heating,7,5,12.07,30
+Tashkent,Non-heating,7,6,13.27,30
+Tashkent,Non-heating,7,7,11.07,30
+Tashkent,Non-heating,7,8,10.8,30
+Tashkent,Non-heating,7,9,10.83,30
+Tashkent,Non-heating,7,10,9.54,28
+Tashkent,Non-heating,7,11,8.83,30
+Tashkent,Non-heating,7,12,7.1,21
+Tashkent,Non-heating,7,13,7.8,30
+Tashkent,Non-heating,7,14,7.31,29
+Tashkent,Non-heating,7,15,5.23,31
+Tashkent,Non-heating,7,16,5.1,31
+Tashkent,Non-heating,7,17,5.03,31
+Tashkent,Non-heating,7,18,5.88,25
+Tashkent,Non-heating,7,19,6.61,31
+Tashkent,Non-heating,7,20,10.87,31
+Tashkent,Non-heating,7,21,17.03,31
+Tashkent,Non-heating,7,22,21.48,31
+Tashkent,Non-heating,7,23,19.67,30
+Tashkent,Non-heating,8,0,19.52,31
+Tashkent,Non-heating,8,1,18.65,31
+Tashkent,Non-heating,8,2,17.6,30
+Tashkent,Non-heating,8,3,15.74,31
+Tashkent,Non-heating,8,4,15.31,29
+Tashkent,Non-heating,8,5,14.8,30
+Tashkent,Non-heating,8,6,13.38,29
+Tashkent,Non-heating,8,7,13.6,30
+Tashkent,Non-heating,8,8,14.47,30
+Tashkent,Non-heating,8,9,17.26,31
+Tashkent,Non-heating,8,10,18.16,31
+Tashkent,Non-heating,8,11,17.23,31
+Tashkent,Non-heating,8,12,15.88,17
+Tashkent,Non-heating,8,13,11.36,28
+Tashkent,Non-heating,8,14,9.17,29
+Tashkent,Non-heating,8,15,8.83,30
+Tashkent,Non-heating,8,16,8.35,31
+Tashkent,Non-heating,8,17,7.97,31
+Tashkent,Non-heating,8,18,9.68,22
+Tashkent,Non-heating,8,19,9.71,31
+Tashkent,Non-heating,8,20,17.23,31
+Tashkent,Non-heating,8,21,21.33,30
+Tashkent,Non-heating,8,22,19.42,31
+Tashkent,Non-heating,8,23,18.45,31
+Tashkent,Non-heating,9,0,29.3,46
+Tashkent,Non-heating,9,1,31.74,47
+Tashkent,Non-heating,9,2,32.55,47
+Tashkent,Non-heating,9,3,31.98,47
+Tashkent,Non-heating,9,4,30.65,46
+Tashkent,Non-heating,9,5,32.78,45
+Tashkent,Non-heating,9,6,30.13,46
+Tashkent,Non-heating,9,7,33.24,45
+Tashkent,Non-heating,9,8,39.44,45
+Tashkent,Non-heating,9,9,41.79,47
+Tashkent,Non-heating,9,10,38.39,46
+Tashkent,Non-heating,9,11,37.8,45
+Tashkent,Non-heating,9,12,32.46,46
+Tashkent,Non-heating,9,13,31.07,46
+Tashkent,Non-heating,9,14,28.28,46
+Tashkent,Non-heating,9,15,28.3,46
+Tashkent,Non-heating,9,16,24.75,44
+Tashkent,Non-heating,9,17,21.23,44
+Tashkent,Non-heating,9,18,24.82,45
+Tashkent,Non-heating,9,19,30.52,46
+Tashkent,Non-heating,9,20,31.23,44
+Tashkent,Non-heating,9,21,29.62,47
+Tashkent,Non-heating,9,22,27.7,46
+Tashkent,Non-heating,9,23,29.69,45
+Tashkent,Non-heating,10,0,32.42,24
+Tashkent,Non-heating,10,1,32.96,24
+Tashkent,Non-heating,10,2,32.28,25
+Tashkent,Non-heating,10,3,34.68,25
+Tashkent,Non-heating,10,4,34.04,25
+Tashkent,Non-heating,10,5,31.08,25
+Tashkent,Non-heating,10,6,30.96,25
+Tashkent,Non-heating,10,7,28.92,25
+Tashkent,Non-heating,10,8,30.8,25
+Tashkent,Non-heating,10,9,26.16,25
+Tashkent,Non-heating,10,10,26.36,25
+Tashkent,Non-heating,10,11,26.84,25
+Tashkent,Non-heating,10,12,24.68,25
+Tashkent,Non-heating,10,13,24.84,25
+Tashkent,Non-heating,10,14,25.96,24
+Tashkent,Non-heating,10,15,23.67,24
+Tashkent,Non-heating,10,16,23.17,24
+Tashkent,Non-heating,10,17,22.08,24
+Tashkent,Non-heating,10,18,24.21,24
+Tashkent,Non-heating,10,19,28.56,25
+Tashkent,Non-heating,10,20,28.19,26
+Tashkent,Non-heating,10,21,30.88,26
+Tashkent,Non-heating,10,22,33.15,26
+Tashkent,Non-heating,10,23,33.27,26
