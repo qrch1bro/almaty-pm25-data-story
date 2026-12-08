@@ -285,8 +285,8 @@ text(s, 10.25, 1.8, 2.9, 5.0, [("Tomorrow: ", "PM2.5, AQI mood mascot, 80 % rang
                                ("Map: ", "4 capitals from our cleaned data"),
                                ("History / Settings: ", "replay unseen days; language, threshold, inputs"),
                                ("Languages: ", "Kazakh · Russian · English")], size=13)
-footer(s, "Streamlit · live Open-Meteo weather + CAMS · same features as notebook 03 · model refitted on all 768 days · "
-          "example run on 7 Dec 2026: 67 µg/m³ for 8 Dec vs 30 from CAMS")
+footer(s, "Live app: almaty-air-alert.streamlit.app · Streamlit · live Open-Meteo weather + CAMS · same features as "
+          "notebook 03 · example run on 7 Dec 2026: 67 µg/m³ for 8 Dec vs 30 from CAMS")
 
 # 14 ---------------------------------------------------------------- recommendations
 s = new_slide("Recommendations for the Department of Ecology", "Story",
@@ -309,9 +309,9 @@ text(s, 7.0, 1.8, 5.8, 5, [("Next: ", "use archived 1-day weather forecasts to t
 # 16 ---------------------------------------------------------------- thanks
 s = new_slide("Thank you — questions?", "Q&A",
               "All: who explains what — Arnur data & wrangling, Arunay analysis & dashboard, Nuray model & recommendations.")
-text(s, 0.6, 2.0, 12, 3, ["Reproduce: python run_all.py --download  (≈ 6 min)",
-                          "Repository: notebooks/, src/, app/, data/, dashboard/, report/, slides/",
-                          "App: python -m streamlit run app/app.py",
+text(s, 0.6, 2.0, 12, 3, ["Live app: almaty-air-alert.streamlit.app",
+                          "Code: github.com/qrch1bro/almaty-pm25-data-story",
+                          "Reproduce: python run_all.py --download  (≈ 6 min)",
                           "Sources: OpenAQ / U.S. State Dept · Open-Meteo (ERA5, CAMS) — CC BY 4.0"], size=18)
 
 OUT.parent.mkdir(parents=True, exist_ok=True)

@@ -4,6 +4,7 @@ CSS 330 Data Wrangling and Visualization · Final project "From Raw Data to Data
 
 **Audience:** Almaty city Department of Ecology & Environment and a residents' air-alert service.
 **Team:** Arnur — data & wrangling · Arunay — analysis & dashboard · Nuray — model, app & story
+**Live app:** <https://almaty-air-alert.streamlit.app> (Streamlit Community Cloud; first load after a quiet period can take ~30 s)
 
 ## Key findings
 | | |
